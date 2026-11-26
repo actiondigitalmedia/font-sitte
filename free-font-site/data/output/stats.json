@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-16T15:24:11+00:00",
-  "total_families": 2209,
-  "total_variants": 9215,
-  "featured_count": 197,
+  "generated_at": "2026-11-26T16:41:38+00:00",
+  "total_families": 2208,
+  "total_variants": 9214,
+  "featured_count": 196,
   "license_policy": "libre-commercial-safe",
   "categories": {
-    "sans-serif": 793,
+    "sans-serif": 792,
     "display": 522,
     "serif": 369,
     "handwriting": 363,
@@ -14,7 +14,7 @@
     "script": 4
   },
   "top_licenses": {
-    "OFL": 2108,
+    "OFL": 2107,
     "ITF FFL": 64,
     "Mixed": 33,
     "CC0": 1,
@@ -37,7 +37,7 @@
     },
     {
       "id": "omnibus-type",
-      "families": 30
+      "families": 29
     },
     {
       "id": "velvetyne",

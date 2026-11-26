@@ -1,6 +1,6 @@
 {
   "source": "omnibus-type",
-  "count": 8,
+  "count": 7,
   "fonts": [
     {
       "id": "omnibus-archivoblack",
@@ -161,48 +161,6 @@
       "preview_text": "Asap Condensed offers a standardized character width on all styles.",
       "download_url": "https://github.com/Omnibus-Type/AsapCondensed.git",
       "github_url": "https://github.com/Omnibus-Type/AsapCondensed",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": []
-    },
-    {
-      "id": "omnibus-leluja",
-      "family_name": "Leluja",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "omnibus-type",
-      "source_url": "https://github.com/Omnibus-Type/Leluja",
-      "foundry": "Omnibus Type",
-      "designers": [],
-      "category": "sans-serif",
-      "subsets": [
-        "latin",
-        "latin-ext"
-      ],
-      "tags": [
-        "omnibus-type",
-        "libre",
-        "brand-grade"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "omnibus-type"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 2,
-      "date_added": null,
-      "last_modified": "2026-10-24T19:23:54Z",
-      "preview_text": "Leluja, inspired by wycinanki, the Polish art of paper cutting. Elegant letterforms with ink-trap details.",
-      "download_url": "https://github.com/Omnibus-Type/Leluja.git",
-      "github_url": "https://github.com/Omnibus-Type/Leluja",
       "variants": [
         {
           "name": "Regular",
