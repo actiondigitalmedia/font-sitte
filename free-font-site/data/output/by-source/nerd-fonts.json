@@ -1,53 +1,7 @@
 {
   "source": "nerd-fonts",
-  "count": 33,
+  "count": 30,
   "fonts": [
-    {
-      "id": "nerd-fonts-0xproto",
-      "family_name": "0xProto",
-      "license_type": "Mixed",
-      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
-      "commercial_use": true,
-      "source": "nerd-fonts",
-      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
-      "foundry": "Nerd Fonts",
-      "designers": [
-        "Ryan L McIntyre (Nerd Fonts Patcher)"
-      ],
-      "category": "monospace",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "nerd-font",
-        "icons",
-        "developer"
-      ],
-      "featured": false,
-      "featured_lists": [],
-      "variable": false,
-      "axes": [],
-      "popularity": 50,
-      "date_added": null,
-      "last_modified": "2026-09-15T08:20:03.812456Z",
-      "preview_text": "λ ∑ ∞ → dev icons included",
-      "download_url": "https://github.com/ryanoasis/nerd-fonts",
-      "github_url": "https://github.com/ryanoasis/nerd-fonts",
-      "variants": [
-        {
-          "name": "0xProto Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {
-            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/0xProto.tar.xz",
-            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/0xProto.zip"
-          }
-        }
-      ],
-      "style_tags": [
-        "monospace-dev"
-      ]
-    },
     {
       "id": "nerd-fonts-3270",
       "family_name": "3270",
@@ -87,52 +41,6 @@
           "files": {
             "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/3270.tar.xz",
             "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/3270.zip"
-          }
-        }
-      ],
-      "style_tags": [
-        "monospace-dev"
-      ]
-    },
-    {
-      "id": "nerd-fonts-agave",
-      "family_name": "Agave",
-      "license_type": "Mixed",
-      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
-      "commercial_use": true,
-      "source": "nerd-fonts",
-      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
-      "foundry": "Nerd Fonts",
-      "designers": [
-        "Ryan L McIntyre (Nerd Fonts Patcher)"
-      ],
-      "category": "monospace",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "nerd-font",
-        "icons",
-        "developer"
-      ],
-      "featured": false,
-      "featured_lists": [],
-      "variable": false,
-      "axes": [],
-      "popularity": 50,
-      "date_added": null,
-      "last_modified": "2026-09-15T08:20:03.812456Z",
-      "preview_text": "λ ∑ ∞ → dev icons included",
-      "download_url": "https://github.com/ryanoasis/nerd-fonts",
-      "github_url": "https://github.com/ryanoasis/nerd-fonts",
-      "variants": [
-        {
-          "name": "Agave Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {
-            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Agave.tar.xz",
-            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Agave.zip"
           }
         }
       ],
@@ -409,52 +317,6 @@
           "files": {
             "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DaddyTimeMono.tar.xz",
             "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DaddyTimeMono.zip"
-          }
-        }
-      ],
-      "style_tags": [
-        "monospace-dev"
-      ]
-    },
-    {
-      "id": "nerd-fonts-departure-mono",
-      "family_name": "Departure Mono",
-      "license_type": "Mixed",
-      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
-      "commercial_use": true,
-      "source": "nerd-fonts",
-      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
-      "foundry": "Nerd Fonts",
-      "designers": [
-        "Ryan L McIntyre (Nerd Fonts Patcher)"
-      ],
-      "category": "monospace",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "nerd-font",
-        "icons",
-        "developer"
-      ],
-      "featured": false,
-      "featured_lists": [],
-      "variable": false,
-      "axes": [],
-      "popularity": 50,
-      "date_added": null,
-      "last_modified": "2026-09-15T08:20:03.812456Z",
-      "preview_text": "λ ∑ ∞ → dev icons included",
-      "download_url": "https://github.com/ryanoasis/nerd-fonts",
-      "github_url": "https://github.com/ryanoasis/nerd-fonts",
-      "variants": [
-        {
-          "name": "Departure Mono Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {
-            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DepartureMono.tar.xz",
-            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DepartureMono.zip"
           }
         }
       ],

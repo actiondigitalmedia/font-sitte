@@ -1,6 +1,6 @@
 {
   "source": "velvetyne",
-  "count": 22,
+  "count": 18,
   "fonts": [
     {
       "id": "velvetyne-bilboinc",
@@ -223,50 +223,6 @@
       ]
     },
     {
-      "id": "velvetyne-daubenton",
-      "family_name": "Daubenton",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Daubenton",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "experimental",
-        "contemporary",
-        "libre"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 33,
-      "date_added": null,
-      "last_modified": "2026-04-02T13:29:38Z",
-      "preview_text": "A serif typeface inspired by engraved letters",
-      "download_url": "https://github.com/velvetyne/Daubenton.git",
-      "github_url": "https://github.com/velvetyne/Daubenton",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental"
-      ]
-    },
-    {
       "id": "velvetyne-format-1452",
       "family_name": "Format_1452",
       "license_type": "OFL",
@@ -443,50 +399,6 @@
       ]
     },
     {
-      "id": "velvetyne-mourier",
-      "family_name": "Mourier",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Mourier",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "experimental",
-        "contemporary",
-        "libre"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 3,
-      "date_added": null,
-      "last_modified": "2025-09-17T00:35:57Z",
-      "preview_text": "Libre typeface from Velvetyne",
-      "download_url": "https://github.com/velvetyne/Mourier.git",
-      "github_url": "https://github.com/velvetyne/Mourier",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental"
-      ]
-    },
-    {
       "id": "velvetyne-pictoporn",
       "family_name": "Pictoporn",
       "license_type": "OFL",
@@ -599,9 +511,9 @@
       ],
       "variable": false,
       "axes": [],
-      "popularity": 19,
+      "popularity": 18,
       "date_added": null,
-      "last_modified": "2026-10-23T01:07:15Z",
+      "last_modified": "2026-12-04T08:11:34Z",
       "preview_text": "Font created during a 3 days workshop, by students from ENSAD Paris",
       "download_url": "https://github.com/velvetyne/resistance-generale.git",
       "github_url": "https://github.com/velvetyne/resistance-generale",
@@ -704,97 +616,6 @@
       "style_tags": [
         "brand-display",
         "experimental"
-      ]
-    },
-    {
-      "id": "velvetyne-sporting-grotesque",
-      "family_name": "Sporting Grotesque",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Sporting-Grotesque",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "contemporary",
-        "experimental",
-        "libre",
-        "sans-serif"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 134,
-      "date_added": null,
-      "last_modified": "2026-12-01T09:58:13Z",
-      "preview_text": "A grotesque typeface by @LucasLeBihan ",
-      "download_url": "https://github.com/velvetyne/Sporting-Grotesque.git",
-      "github_url": "https://github.com/velvetyne/Sporting-Grotesque",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental"
-      ]
-    },
-    {
-      "id": "velvetyne-trickster",
-      "family_name": "Trickster",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Trickster",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "blackletter",
-        "contemporary",
-        "experimental",
-        "libre"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 33,
-      "date_added": null,
-      "last_modified": "2026-10-07T13:48:47Z",
-      "preview_text": "Libre font Trickster",
-      "download_url": "https://github.com/velvetyne/Trickster.git",
-      "github_url": "https://github.com/velvetyne/Trickster",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental",
-        "old-english"
       ]
     },
     {

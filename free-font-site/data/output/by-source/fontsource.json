@@ -1,7 +1,53 @@
 {
   "source": "fontsource",
-  "count": 112,
+  "count": 198,
   "fonts": [
+    {
+      "id": "fontsource-daubenton",
+      "family_name": "Daubenton",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/daubenton",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "contemporary",
+        "experimental",
+        "fontsource",
+        "libre",
+        "other"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "velvetyne"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2017-08-18",
+      "last_modified": "2017-08-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/daubenton",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "experimental",
+        "slab-workhorse"
+      ]
+    },
     {
       "id": "fontsource-junction",
       "family_name": "Junction",
@@ -146,6 +192,52 @@
       ]
     },
     {
+      "id": "fontsource-mourier",
+      "family_name": "Mourier",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/mourier",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "contemporary",
+        "experimental",
+        "fontsource",
+        "libre",
+        "other"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "velvetyne"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2020-11-05",
+      "last_modified": "2020-11-05",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/mourier",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display",
+        "experimental"
+      ]
+    },
+    {
       "id": "fontsource-ostrich-sans",
       "family_name": "Ostrich Sans",
       "license_type": "OFL",
@@ -208,6 +300,283 @@
       "style_tags": [
         "brand-display"
       ]
+    },
+    {
+      "id": "fontsource-sporting-grotesque",
+      "family_name": "Sporting Grotesque",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/sporting-grotesque",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "contemporary",
+        "experimental",
+        "fontsource",
+        "libre",
+        "other",
+        "sans-serif"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "velvetyne"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2021-03-05",
+      "last_modified": "2021-03-05",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/sporting-grotesque",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "experimental"
+      ]
+    },
+    {
+      "id": "fontsource-trickster",
+      "family_name": "Trickster",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/trickster",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "blackletter",
+        "contemporary",
+        "experimental",
+        "fontsource",
+        "libre",
+        "other"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "velvetyne"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2020-02-07",
+      "last_modified": "2020-02-07",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/trickster",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display",
+        "experimental",
+        "old-english"
+      ]
+    },
+    {
+      "id": "fontsource-0xproto",
+      "family_name": "0xProto",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/0xproto",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "developer",
+        "fontsource",
+        "icons",
+        "nerd-font",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-01-16",
+      "last_modified": "2026-01-16",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/0xproto",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-acari-sans",
+      "family_name": "Acari Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/acari-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-28",
+      "last_modified": "2026-11-28",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/acari-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
     },
     {
       "id": "fontsource-adwaita-mono",
@@ -411,6 +780,55 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-agave",
+      "family_name": "Agave",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/agave",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "developer",
+        "fontsource",
+        "icons",
+        "nerd-font",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-09-15",
+      "last_modified": "2026-09-15",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/agave",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
       "id": "fontsource-aileron",
       "family_name": "Aileron",
       "license_type": "CC0",
@@ -514,6 +932,226 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-allo",
+      "family_name": "Allo",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/allo",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-12-02",
+      "last_modified": "2026-12-02",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/allo",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-amdal",
+      "family_name": "AMDAL",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/amdal",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "tifinagh"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2022-01-12",
+      "last_modified": "2022-01-12",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/amdal",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
+      "id": "fontsource-anthony",
+      "family_name": "Anthony",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/anthony",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2021-02-01",
+      "last_modified": "2021-02-01",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/anthony",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
     },
     {
       "id": "fontsource-apfel-grotezk",
@@ -700,6 +1338,46 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-backout",
+      "family_name": "BackOut",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/backout",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2022-10-04",
+      "last_modified": "2022-10-04",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/backout",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
       "id": "fontsource-bagnard",
       "family_name": "Bagnard",
       "license_type": "OFL",
@@ -776,6 +1454,92 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-baocanmou-huiting",
+      "family_name": "BaoCanMou HuiTing",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/baocanmou-huiting",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "handwriting",
+      "subsets": [
+        "chinese-simplified"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-10-03",
+      "last_modified": "2026-10-03",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/baocanmou-huiting",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "handwritten-script"
+      ]
+    },
+    {
+      "id": "fontsource-basteleur",
+      "family_name": "Basteleur",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/basteleur",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2023-05-16",
+      "last_modified": "2023-05-16",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/basteleur",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
     },
     {
       "id": "fontsource-blackout-midnight",
@@ -1003,8 +1767,8 @@
       "variable": false,
       "axes": [],
       "popularity": null,
-      "date_added": "2023-05-15",
-      "last_modified": "2023-05-15",
+      "date_added": "2026-08-24",
+      "last_modified": "2026-08-24",
       "preview_text": "The quick brown fox jumps over the lazy dog",
       "download_url": "https://fontsource.org/fonts/bravura-text",
       "github_url": null,
@@ -1017,6 +1781,46 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-cantique",
+      "family_name": "Cantique",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cantique",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2020-03-10",
+      "last_modified": "2020-03-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cantique",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
     },
     {
       "id": "fontsource-chunk-five",
@@ -1070,7 +1874,8 @@
       "designers": [],
       "category": "sans-serif",
       "subsets": [
-        "latin"
+        "latin",
+        "cyrillic"
       ],
       "tags": [
         "fontsource",
@@ -1150,6 +1955,481 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-cmu-bright",
+      "family_name": "CMU Bright",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-bright",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-bright",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-cmu-classical-serif",
+      "family_name": "CMU Classical Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-classical-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-classical-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-cmu-concrete",
+      "family_name": "CMU Concrete",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-concrete",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-concrete",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-cmu-sans-serif",
+      "family_name": "CMU Sans Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-sans-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-sans-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-cmu-sans-serif-demi-condensed",
+      "family_name": "CMU Sans Serif Demi Condensed",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-sans-serif-demi-condensed",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-sans-serif-demi-condensed",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-cmu-serif",
+      "family_name": "CMU Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-cmu-serif-upright-italic",
+      "family_name": "CMU Serif Upright Italic",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-serif-upright-italic",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-serif-upright-italic",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-cmu-typewriter-text",
+      "family_name": "CMU Typewriter Text",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-typewriter-text",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-typewriter-text",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-cmu-typewriter-text-variable-width",
+      "family_name": "CMU Typewriter Text Variable Width",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cmu-typewriter-text-variable-width",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2009-06-18",
+      "last_modified": "2009-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cmu-typewriter-text-variable-width",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse",
+        "web-modern"
+      ]
     },
     {
       "id": "fontsource-comic-mono",
@@ -1436,6 +2716,112 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-cooper",
+      "family_name": "Cooper*",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/cooper",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-05-25",
+      "last_modified": "2025-05-25",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/cooper",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
       "id": "fontsource-dejavu-math",
       "family_name": "DejaVu Math",
       "license_type": "OFL",
@@ -1648,6 +3034,129 @@
       "style_tags": [
         "slab-workhorse"
       ]
+    },
+    {
+      "id": "fontsource-departure-mono",
+      "family_name": "Departure Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/departure-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "developer",
+        "fontsource",
+        "icons",
+        "nerd-font",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-05-25",
+      "last_modified": "2025-05-25",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/departure-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-dindot",
+      "family_name": "DINDOT",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/dindot",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-12",
+      "last_modified": "2026-11-12",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/dindot",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
     },
     {
       "id": "fontsource-dseg-weather",
@@ -2301,6 +3810,74 @@
         {
           "name": "Regular",
           "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-eudoxus-sans",
+      "family_name": "Eudoxus Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/eudoxus-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2021-01-07",
+      "last_modified": "2021-01-07",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/eudoxus-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
           "style": "normal",
           "files": {}
         }
@@ -3540,6 +5117,112 @@
       ]
     },
     {
+      "id": "fontsource-garamontio",
+      "family_name": "Garamontio",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/garamontio",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-27",
+      "last_modified": "2026-11-27",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/garamontio",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "450 normal",
+          "weight": 450,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "450 italic",
+          "weight": 450,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
       "id": "fontsource-geist-sans",
       "family_name": "Geist Sans",
       "license_type": "OFL",
@@ -3628,6 +5311,47 @@
       ]
     },
     {
+      "id": "fontsource-geist-serif",
+      "family_name": "Geist Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/geist-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-06",
+      "last_modified": "2026-11-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/geist-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse",
+        "web-modern"
+      ]
+    },
+    {
       "id": "fontsource-genjyuu-gothic",
       "family_name": "Genjyuu Gothic",
       "license_type": "OFL",
@@ -3702,6 +5426,386 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-goeist",
+      "family_name": "Goeist",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/goeist",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-15",
+      "last_modified": "2026-11-15",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/goeist",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-goeist-mono",
+      "family_name": "Goeist Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/goeist-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-15",
+      "last_modified": "2026-11-15",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/goeist-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-grotesk",
+      "family_name": "Grotesk",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/grotesk",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2023-01-13",
+      "last_modified": "2023-01-13",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/grotesk",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "120 normal",
+          "weight": 120,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "310 normal",
+          "weight": 310,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "web-modern"
+      ]
+    },
+    {
+      "id": "fontsource-gulax",
+      "family_name": "Gulax",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/gulax",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2021-03-29",
+      "last_modified": "2021-03-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/gulax",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
       "id": "fontsource-hauora-sans",
       "family_name": "Hauora Sans",
       "license_type": "OFL",
@@ -3774,6 +5878,65 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-heuristica",
+      "family_name": "Heuristica",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/heuristica",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other",
+        "serif"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2024-01-30",
+      "last_modified": "2024-01-30",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/heuristica",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
     },
     {
       "id": "fontsource-ia-writer-duo",
@@ -3946,6 +6109,87 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-imago-mundi-mei",
+      "family_name": "Imago Mundi Mei",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/imago-mundi-mei",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2020-03-06",
+      "last_modified": "2020-03-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/imago-mundi-mei",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
+      "id": "fontsource-interlope",
+      "family_name": "Interlope",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/interlope",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "handwriting",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-10-01",
+      "last_modified": "2025-10-01",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/interlope",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "handwritten-script",
+        "web-modern"
+      ]
     },
     {
       "id": "fontsource-iosevka",
@@ -4662,6 +6906,124 @@
       ]
     },
     {
+      "id": "fontsource-juliamono",
+      "family_name": "JuliaMono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/juliamono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-07-18",
+      "last_modified": "2026-07-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/juliamono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
       "id": "fontsource-karmilla",
       "family_name": "Karmilla",
       "license_type": "OFL",
@@ -4700,6 +7062,822 @@
         {
           "name": "700 normal",
           "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-katagami-mono",
+      "family_name": "Katagami Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/katagami-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "full"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-29",
+      "last_modified": "2026-11-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/katagami-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-katagami-round",
+      "family_name": "Katagami Round",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/katagami-round",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "full"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-29",
+      "last_modified": "2026-11-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/katagami-round",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-katagami-sans",
+      "family_name": "Katagami Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/katagami-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "full"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-29",
+      "last_modified": "2026-11-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/katagami-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-katagami-serif",
+      "family_name": "Katagami Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/katagami-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "full"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-29",
+      "last_modified": "2026-11-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/katagami-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-katagami-text",
+      "family_name": "Katagami Text",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/katagami-text",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "full"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-29",
+      "last_modified": "2026-11-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/katagami-text",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-krama-brahmi",
+      "family_name": "Krama Brahmi",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/krama-brahmi",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "brahmi"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-12-05",
+      "last_modified": "2026-12-05",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/krama-brahmi",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-landui-pro",
+      "family_name": "LandUI Pro",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/landui-pro",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-15",
+      "last_modified": "2026-11-15",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/landui-pro",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
           "style": "normal",
           "files": {}
         }
@@ -4762,6 +7940,138 @@
         {
           "name": "500 normal",
           "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-libron",
+      "family_name": "Libron",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/libron",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-12-05",
+      "last_modified": "2026-12-05",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/libron",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-lineal",
+      "family_name": "Lineal",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/lineal",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2023-12-15",
+      "last_modified": "2023-12-15",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/lineal",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
           "style": "normal",
           "files": {}
         },
@@ -4973,6 +8283,92 @@
       ]
     },
     {
+      "id": "fontsource-margazhi",
+      "family_name": "Margazhi",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/margazhi",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-30",
+      "last_modified": "2026-11-30",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/margazhi",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
+      "id": "fontsource-mess",
+      "family_name": "Mess",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/mess",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2020-09-29",
+      "last_modified": "2020-09-29",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/mess",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
       "id": "fontsource-metropolis",
       "family_name": "Metropolis",
       "license_type": "Unlicense",
@@ -5111,6 +8507,65 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-minipax",
+      "family_name": "Minipax",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/minipax",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other",
+        "slab-serif"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2024-08-27",
+      "last_modified": "2024-08-27",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/minipax",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
     },
     {
       "id": "fontsource-monaspace-argon",
@@ -5703,6 +9158,112 @@
       ]
     },
     {
+      "id": "fontsource-monocraft",
+      "family_name": "Monocraft",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/monocraft",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-12-06",
+      "last_modified": "2025-12-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/monocraft",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
       "id": "fontsource-mononoki",
       "family_name": "Mononoki",
       "license_type": "OFL",
@@ -5762,6 +9323,216 @@
       "style_tags": [
         "monospace-dev"
       ]
+    },
+    {
+      "id": "fontsource-monostain",
+      "family_name": "Monostain",
+      "license_type": "CC0",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/monostain",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-07",
+      "last_modified": "2026-11-07",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/monostain",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-multa-pecunia",
+      "family_name": "Multa Pecunia",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/multa-pecunia",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-12-28",
+      "last_modified": "2025-12-28",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/multa-pecunia",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "950 normal",
+          "weight": 950,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "950 italic",
+          "weight": 950,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
     },
     {
       "id": "fontsource-nebula-sans",
@@ -5948,6 +9719,122 @@
       "style_tags": [
         "monospace-dev"
       ]
+    },
+    {
+      "id": "fontsource-odra-sans",
+      "family_name": "Odra Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/odra-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-10-30",
+      "last_modified": "2026-10-30",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/odra-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
     },
     {
       "id": "fontsource-open-runde",
@@ -6394,6 +10281,252 @@
         {
           "name": "400 italic",
           "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-optician-sans",
+      "family_name": "Optician Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/optician-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2021-12-19",
+      "last_modified": "2021-12-19",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/optician-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-pandai-junior",
+      "family_name": "Pandai Junior",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pandai-junior",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-12-02",
+      "last_modified": "2026-12-02",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pandai-junior",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-pass-a38",
+      "family_name": "Pass A38",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pass-a38",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-12-28",
+      "last_modified": "2025-12-28",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pass-a38",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
           "style": "italic",
           "files": {}
         },
@@ -6908,6 +11041,312 @@
       ]
     },
     {
+      "id": "fontsource-planetaire-mono-text",
+      "family_name": "Planetaire Mono Text",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/planetaire-mono-text",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-09-08",
+      "last_modified": "2026-09-08",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/planetaire-mono-text",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-pocketgull",
+      "family_name": "PocketGull",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pocketgull",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-10",
+      "last_modified": "2026-11-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pocketgull",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-pocketgull-inline",
+      "family_name": "PocketGull Inline",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pocketgull-inline",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-10",
+      "last_modified": "2026-11-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pocketgull-inline",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
+      "id": "fontsource-pocketgull-mono",
+      "family_name": "PocketGull Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pocketgull-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-10",
+      "last_modified": "2026-11-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pocketgull-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-pocketgull-slab",
+      "family_name": "PocketGull Slab",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pocketgull-slab",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "slab-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-10",
+      "last_modified": "2026-11-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pocketgull-slab",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
       "id": "fontsource-pretendard",
       "family_name": "Pretendard",
       "license_type": "OFL",
@@ -6994,6 +11433,710 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-pretendard-gov",
+      "family_name": "Pretendard GOV",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pretendard-gov",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-glyph"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-04-22",
+      "last_modified": "2026-04-22",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pretendard-gov",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-pretendard-jp",
+      "family_name": "Pretendard JP",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pretendard-jp",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-04-22",
+      "last_modified": "2026-04-22",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pretendard-jp",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-pretendard-std",
+      "family_name": "Pretendard Std",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/pretendard-std",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-04-22",
+      "last_modified": "2026-04-22",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/pretendard-std",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-profontiix",
+      "family_name": "ProFontIIx",
+      "license_type": "MIT",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/profontiix",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2008-04-02",
+      "last_modified": "2008-04-02",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/profontiix",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-profontwindows",
+      "family_name": "ProFontWindows",
+      "license_type": "MIT",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/profontwindows",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other",
+        "sans-serif"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2004-01-04",
+      "last_modified": "2004-01-04",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/profontwindows",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-publica-ignominia",
+      "family_name": "Publica Ignominia",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/publica-ignominia",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-12-28",
+      "last_modified": "2025-12-28",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/publica-ignominia",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-raveo",
+      "family_name": "Raveo",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/raveo",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-13",
+      "last_modified": "2026-11-13",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/raveo",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-rit-rachana",
+      "family_name": "RIT Rachana",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/rit-rachana",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-01-12",
+      "last_modified": "2025-01-12",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/rit-rachana",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-rosmaryn-esoteric",
+      "family_name": "Rosmaryn Esoteric",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/rosmaryn-esoteric",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "other",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-25",
+      "last_modified": "2026-11-25",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/rosmaryn-esoteric",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
       "id": "fontsource-rubik-one",
       "family_name": "Rubik One",
       "license_type": "OFL",
@@ -7032,6 +12175,512 @@
       "style_tags": []
     },
     {
+      "id": "fontsource-saguna-mono",
+      "family_name": "Saguna Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/saguna-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-03",
+      "last_modified": "2026-11-03",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/saguna-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-sixrow",
+      "family_name": "Sixrow",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/sixrow",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-06",
+      "last_modified": "2026-11-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/sixrow",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
+    },
+    {
+      "id": "fontsource-sixrow-mono",
+      "family_name": "Sixrow Mono",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/sixrow-mono",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-06",
+      "last_modified": "2026-11-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/sixrow-mono",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-sligoil",
+      "family_name": "Sligoil",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/sligoil",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-06-10",
+      "last_modified": "2026-06-10",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/sligoil",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-smiley-sans",
+      "family_name": "Smiley Sans",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/smiley-sans",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "chinese-simplified"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2024-02-07",
+      "last_modified": "2024-02-07",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/smiley-sans",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-source-han-sans-vf",
+      "family_name": "Source Han Sans VF",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/source-han-sans-vf",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "japanese"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": true,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-06-18",
+      "last_modified": "2025-06-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/source-han-sans-vf",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "250 normal",
+          "weight": 250,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "350 normal",
+          "weight": 350,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
       "id": "fontsource-syne-italic",
       "family_name": "Syne Italic",
       "license_type": "OFL",
@@ -7063,6 +12712,270 @@
         {
           "name": "400 italic",
           "weight": 400,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-traveller-screen",
+      "family_name": "Traveller Screen",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/traveller-screen",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-06",
+      "last_modified": "2026-11-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/traveller-screen",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-traveller-sign",
+      "family_name": "Traveller Sign",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/traveller-sign",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-06",
+      "last_modified": "2026-11-06",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/traveller-sign",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-turkelton-two",
+      "family_name": "Turkelton Two",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/turkelton-two",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-03-01",
+      "last_modified": "2025-03-01",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/turkelton-two",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "100 normal",
+          "weight": 100,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "100 italic",
+          "weight": 100,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
           "style": "italic",
           "files": {}
         }
@@ -7165,6 +13078,46 @@
       ]
     },
     {
+      "id": "fontsource-undefined-medium",
+      "family_name": "Undefined Medium",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/undefined-medium",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2024-04-30",
+      "last_modified": "2024-04-30",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/undefined-medium",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
       "id": "fontsource-unifont",
       "family_name": "Unifont",
       "license_type": "OFL",
@@ -7240,6 +13193,446 @@
       ],
       "style_tags": [
         "monospace-dev"
+      ]
+    },
+    {
+      "id": "fontsource-vermiglione",
+      "family_name": "Vermiglione",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/vermiglione",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2025-12-28",
+      "last_modified": "2025-12-28",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/vermiglione",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "450 normal",
+          "weight": 450,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "450 italic",
+          "weight": 450,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-vigil",
+      "family_name": "Vigil",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/vigil",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-18",
+      "last_modified": "2026-11-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/vigil",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "fontsource-vigil-serif",
+      "family_name": "Vigil Serif",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/vigil-serif",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "serif",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-11-18",
+      "last_modified": "2026-11-18",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/vigil-serif",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "300 italic",
+          "weight": 300,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "400 italic",
+          "weight": 400,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "500 normal",
+          "weight": 500,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "500 italic",
+          "weight": 500,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "600 normal",
+          "weight": 600,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "600 italic",
+          "weight": 600,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 italic",
+          "weight": 700,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "800 normal",
+          "weight": 800,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "800 italic",
+          "weight": 800,
+          "style": "italic",
+          "files": {}
+        },
+        {
+          "name": "900 normal",
+          "weight": 900,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "900 italic",
+          "weight": 900,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "fontsource-virgil",
+      "family_name": "Virgil",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/virgil",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "handwriting",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2024-09-20",
+      "last_modified": "2024-09-20",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/virgil",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "handwritten-script"
+      ]
+    },
+    {
+      "id": "fontsource-vtf-victorianna",
+      "family_name": "VTF Victorianna",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/vtf-victorianna",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other",
+        "slab-serif"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2017-08-21",
+      "last_modified": "2017-08-21",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/vtf-victorianna",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "200 normal",
+          "weight": 200,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "200 italic",
+          "weight": 200,
+          "style": "italic",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display",
+        "slab-workhorse"
       ]
     },
     {
@@ -7723,6 +14116,58 @@
         }
       ],
       "style_tags": []
+    },
+    {
+      "id": "fontsource-yantar",
+      "family_name": "Yantar",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "fontsource",
+      "source_url": "https://fontsource.org/fonts/yantar",
+      "foundry": "Fontsource",
+      "designers": [],
+      "category": "display",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "fontsource",
+        "other"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": null,
+      "date_added": "2026-09-30",
+      "last_modified": "2026-09-30",
+      "preview_text": "The quick brown fox jumps over the lazy dog",
+      "download_url": "https://fontsource.org/fonts/yantar",
+      "github_url": null,
+      "variants": [
+        {
+          "name": "300 normal",
+          "weight": 300,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        },
+        {
+          "name": "700 normal",
+          "weight": 700,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": [
+        "brand-display"
+      ]
     }
   ]
 }
