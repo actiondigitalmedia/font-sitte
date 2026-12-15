@@ -1,6 +1,6 @@
 {
   "source": "nerd-fonts",
-  "count": 30,
+  "count": 28,
   "fonts": [
     {
       "id": "nerd-fonts-3270",
@@ -233,52 +233,6 @@
       ]
     },
     {
-      "id": "nerd-fonts-d2coding",
-      "family_name": "D2Coding",
-      "license_type": "Mixed",
-      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
-      "commercial_use": true,
-      "source": "nerd-fonts",
-      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
-      "foundry": "Nerd Fonts",
-      "designers": [
-        "Ryan L McIntyre (Nerd Fonts Patcher)"
-      ],
-      "category": "monospace",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "nerd-font",
-        "icons",
-        "developer"
-      ],
-      "featured": false,
-      "featured_lists": [],
-      "variable": false,
-      "axes": [],
-      "popularity": 50,
-      "date_added": null,
-      "last_modified": "2026-09-15T08:20:03.812456Z",
-      "preview_text": "λ ∑ ∞ → dev icons included",
-      "download_url": "https://github.com/ryanoasis/nerd-fonts",
-      "github_url": "https://github.com/ryanoasis/nerd-fonts",
-      "variants": [
-        {
-          "name": "D2Coding Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {
-            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/D2Coding.tar.xz",
-            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/D2Coding.zip"
-          }
-        }
-      ],
-      "style_tags": [
-        "monospace-dev"
-      ]
-    },
-    {
       "id": "nerd-fonts-daddytime-mono",
       "family_name": "DaddyTime Mono",
       "license_type": "Mixed",
@@ -455,52 +409,6 @@
           "files": {
             "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Gohu.tar.xz",
             "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Gohu.zip"
-          }
-        }
-      ],
-      "style_tags": [
-        "monospace-dev"
-      ]
-    },
-    {
-      "id": "nerd-fonts-hasklig",
-      "family_name": "Hasklig",
-      "license_type": "Mixed",
-      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
-      "commercial_use": true,
-      "source": "nerd-fonts",
-      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
-      "foundry": "Nerd Fonts",
-      "designers": [
-        "Ryan L McIntyre (Nerd Fonts Patcher)"
-      ],
-      "category": "monospace",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "nerd-font",
-        "icons",
-        "developer"
-      ],
-      "featured": false,
-      "featured_lists": [],
-      "variable": false,
-      "axes": [],
-      "popularity": 50,
-      "date_added": null,
-      "last_modified": "2026-09-15T08:20:03.812456Z",
-      "preview_text": "λ ∑ ∞ → dev icons included",
-      "download_url": "https://github.com/ryanoasis/nerd-fonts",
-      "github_url": "https://github.com/ryanoasis/nerd-fonts",
-      "variants": [
-        {
-          "name": "Hasklig Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {
-            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hasklig.tar.xz",
-            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hasklig.zip"
           }
         }
       ],
