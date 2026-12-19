@@ -1,0 +1,21 @@
+{
+  "project": "font-sitte",
+  "updated_at": "2026-12-19T10:22:00Z",
+  "status": "staging-seo-sitemaps-ready",
+  "branch": "cursor/font-seo-sitemaps-43e3",
+  "metrics": {
+    "total_families": 2350,
+    "preview_enriched": 2234,
+    "total_variants": 10246,
+    "sitemap_urls": 2361
+  },
+  "key_paths": {
+    "build_all": "free-font-site/scripts/build_all.py",
+    "seo_publish": "free-font-site/scripts/seo_publish.py",
+    "seo_engine_fork": "free-font-site/seo-engine/",
+    "gsc_bing_setup": "free-font-site/docs/GSC_BING_SETUP.md",
+    "static_site": "free-font-site/dist/",
+    "serve": "free-font-site/scripts/serve.py",
+    "workflow": ".github/workflows/deploy-pages.yml"
+  }
+}

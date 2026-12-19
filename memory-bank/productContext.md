@@ -24,7 +24,7 @@ Designers and developers need one place to discover **legitimately free, commerc
 ## Target categories
 Serif, Sans-serif, Display, Handwriting, Monospace, Slab, Script, Featured, Variable, Brand-grade, Experimental
 
-## Current catalog stats (2026-07-19)
-- **2,013** merged families (deduplicated, commercial-safe)
-- **7,875** variants
-- **105** featured families
+## Current catalog stats (2026-12-15)
+- **2,350** merged families (deduplicated, commercial-safe)
+- **10,246** variants
+- **196** featured families

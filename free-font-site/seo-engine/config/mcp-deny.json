@@ -1,0 +1,16 @@
+{
+  "search-console": [
+    "sitemaps_submit",
+    "sitemaps_delete",
+    "sites_manage",
+    "accounts_manage",
+    "indexing_submit"
+  ],
+  "gsc": [
+    "submit_sitemap",
+    "delete_sitemap",
+    "manage_sitemaps",
+    "add_site",
+    "delete_site"
+  ]
+}

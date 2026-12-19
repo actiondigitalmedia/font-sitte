@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__search-console__sitemaps_submit",
+      "mcp__search-console__sitemaps_delete",
+      "mcp__search-console__sites_manage",
+      "mcp__search-console__accounts_manage",
+      "mcp__search-console__indexing_submit",
+      "mcp__gsc__submit_sitemap",
+      "mcp__gsc__delete_sitemap",
+      "mcp__gsc__manage_sitemaps",
+      "mcp__gsc__add_site",
+      "mcp__gsc__delete_site"
+    ]
+  }
+}

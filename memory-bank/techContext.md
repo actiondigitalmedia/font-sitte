@@ -7,12 +7,15 @@
 | Data format | JSON (catalog), CSV (flat export), JSON Schema |
 | Web UI | Vanilla HTML/CSS/JS (no build step) |
 | Dev server | `python3 -m http.server 8080 --bind 0.0.0.0` |
-| Version control | Git, branch `cursor/free-font-aggregation-43e3` |
+| Version control | Git, branch `cursor/font-seo-sitemaps-43e3` |
+| SEO | Fork of seo-engine in `free-font-site/seo-engine/` |
 
 ## Dependencies
 ```
 requests>=2.31.0
 beautifulsoup4>=4.12.0
+pyyaml>=6.0.1
+jsonschema>=4.23.0
 ```
 
 ## External APIs / endpoints
