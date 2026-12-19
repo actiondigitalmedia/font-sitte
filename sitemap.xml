@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/ai/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/category/display/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/category/handwriting/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/category/monospace/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -207,10 +208,12 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontshare-zodiak/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-0xproto/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nerd-fonts-3270/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-aaram/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/abeezee/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/abel/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/abhaya-libre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aboreto/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-absans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/abyssinica-sil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-acari-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aclonica/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -229,6 +232,9 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/agrave-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/agu-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aguafina-script/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ahmi-pixel/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ahmicode/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ahmiprint/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-aileron/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/akatab/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/akaya-kanadaka/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -241,6 +247,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alata/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alatsi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/albert-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-aldot/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aldrich/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alef/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alegreya/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -268,6 +275,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/almendra/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/almendra-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/almendra-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-altertable-sans-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-altertable-sans-text/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-aluck-ultralegible/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-aluck-ultralegible-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alumni-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alumni-sans-collegiate-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/alumni-sans-inline-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -317,11 +328,14 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-apfel-grotezk/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ar-one-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/arapey/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-arboryx/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-arboryx-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/arbutus/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/arbutus-slab/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/architects-daughter/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/archivo-black/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/archivo-narrow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-arclight/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/are-you-serious/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aref-ruqaa/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/aref-ruqaa-ink/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -388,6 +402,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/barlow-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/barlow-semi-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/barriecito/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-barzel/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/basic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/baskervville/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/baskervville-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -431,6 +446,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/birthstone/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/birthstone-bounce/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/biryani/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-bit-bit/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bitcount/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bitcount-grid-double/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bitcount-grid-double-ink/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -475,6 +491,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bpmf-iansui/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bpmf-zihi-kai-std/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/braah-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-brandswot-modular/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-bravura/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-bravura-text/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/brawler/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -483,6 +500,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bruno-ace/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bruno-ace-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/brygada-1918/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-bubble-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bubblegum-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/bubbler-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/buda/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -628,7 +646,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/crete-round/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/croissant-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/crushed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-csu-avva-shenouda/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-cubuk/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/cuprum/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-curto-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/cute-font/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/cutive/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/cutive-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -640,11 +661,14 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/danfo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dangrek/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/darker-grotesque/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-darn-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-darn-text/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/darumadrop-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/datatype/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/david-libre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dawning-of-a-new-day/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/days-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dehemi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dejavu-math/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dejavu-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dejavu-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -658,13 +682,16 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/della-respira/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/denk-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-departure-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-devadot/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/devonshire/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dhivehi-muraka/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dhurjati/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/didact-gothic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dindot/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dinish/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dinish-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dinish-expanded/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dinsical/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/diphylleia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/diplomata/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/diplomata-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -680,6 +707,9 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dorsa/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dosis/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dotgothic16/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dotmatrix-code/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dotmatrix-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-dotmatrix-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/doto/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-doulos-sil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dr-sugiyama/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -701,6 +731,9 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/dynapuff/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/eagle-lake/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/east-sea-dokdo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-easytype-focus/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-easytype-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-easytype-steady/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/eater/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/eb-garamond/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/economica/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -746,6 +779,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/esteban/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/estedad/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/estonia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-estrada/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-eudoxus-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/euphoria-script/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ewert/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -779,7 +813,9 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fira-sans-extra-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-firago/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/firjar/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-fis/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fjalla-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-fjellrune/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fjord-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/flamenco/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/flavors/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -787,6 +823,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/flow-block/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/flow-circular/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/flow-rounded/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-fluma/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/foldit/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fondamento/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontdiner-swanky/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -935,6 +972,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hachi-maru-pop/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hahmlet/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/halant/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-halo-rounded/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hammersmith-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hanalei/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hanalei-fill/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -945,9 +983,11 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/happy-monkey/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/harmattan/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-hasklig/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-haskoy/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-hauora-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/headland-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nerd-fonts-heavydata/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-heblock/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hedvig-letters-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hedvig-letters-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/heebo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -973,6 +1013,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hubot-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/huninn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/hurricane/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-hyle-deco/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nerd-fonts-ia-writer/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ia-writer-duo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ia-writer-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -995,6 +1036,9 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/iceberg/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/iceland/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/idiqlat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-igne/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ilmek-kanavice/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ilmek-orgu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/im-fell-double-pica/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/im-fell-double-pica-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/im-fell-dw-pica/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1061,6 +1105,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/jersey-20-charted/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/jersey-25/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/jersey-25-charted/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-jharokha/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/jim-nightshade/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/joan/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/jockey-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1081,6 +1126,8 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/just-another-hand/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/just-me-again-down-here/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/k2d/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kabartma/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kabartma-serit/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kablammo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kadwa/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kaisei-decol/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1089,6 +1136,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kaisei-tokumin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kakao-big-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kakao-small-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kalem-kesik/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kalem-kontrast/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kalem-lokum/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kalem-serit/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kalnia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kalnia-glaze/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kameron/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1097,6 +1148,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kantumruy-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kapakana/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/karantina/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kariye/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/karla-tamil-inclined/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/karla-tamil-upright/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-karmilla/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1112,11 +1164,13 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kay-pho-du/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kdam-thmor-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/keania-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kecal/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kedebideri/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kelly-slab/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kenia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/khmer/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/khula/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kibernetyk-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kings/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kirang-haerang/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kite-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1140,6 +1194,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/krona-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/krub/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kufam/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-kuhmard/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kulim-park/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kumar-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/kumar-one-outline/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1154,6 +1209,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-landui-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/langar/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lateef/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-lavasciuga/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lavishly-yours/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/league-script/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/leckerli-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1161,6 +1217,11 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lekton/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lemon/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lemonada/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-leraw/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-letterwell-infant/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-letterwell-infant-spaced/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-letterwell-primary/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-letterwell-primary-spaced/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lexend-deca/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lexend-exa/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lexend-giga/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1190,6 +1251,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-libron/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/licorice/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/life-savers/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-lil-grotesk/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lilex/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lilita-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lily-script-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1207,6 +1269,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/livvic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lobster/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/lobster-two/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-loci/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/londrina-outline/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/londrina-shadow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/londrina-sketch/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1272,7 +1335,12 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mate/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mate-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/matemasie/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-matris/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-matris-kod/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-mattone/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/maven-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-mazius-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-mckitrick/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mclaren/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mea-culpa/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/meddon/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1313,11 +1381,15 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mirza/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/miss-fajardose/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mitr/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-mluvka/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mochiy-pop-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mochiy-pop-p-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/modak/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/modern-antiqua/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/moderustic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-modul/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-modul-dot/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-modul-grid/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mogra/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mohave/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/moirai-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1376,6 +1448,8 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mynerve/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/mystery-quest/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nabla/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nacelle/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nafile/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/namdhinggo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nanum-brush-script/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nanum-gothic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1386,6 +1460,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nata-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/national-park/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nebula-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-necto-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/neonderthaw/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nerko-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/neucha/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1395,8 +1470,13 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/new-tegomin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/news-cycle/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/newsreader/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-neythal/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/niconne/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nini-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nini-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/niramit/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nithya-ranjana-du/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nithya-ranjana-nu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nixie-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nobile/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nokora/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1633,6 +1713,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nunito-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nuosu-sil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-nyght-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-oare-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-obvia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-obvia-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-obvia-pixel-circle/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1665,6 +1746,8 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/orelega-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/orienta/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/original-surfer/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ortica-angular/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ortica-linear/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/over-the-rainbow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/overlock/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/overlock-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1681,8 +1764,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/palanquin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/palanquin-dark/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/palette-mosaic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-panamera/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-pandai-junior/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/pangolin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-paper-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/paprika/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/parastoo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/parisienne/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1700,6 +1785,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/pavanam/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/paytone-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-peace-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-pear-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/peddana/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/peralta/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/permanent-marker/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1875,6 +1961,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/protest-revolution/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/protest-riot/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/protest-strike/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-proxy-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/proza-libre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/pt-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/pt-sans-caption/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1938,9 +2025,12 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/reenie-beanie/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/reggae-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rem/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-remedy-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-remedy-sans-ui/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rethink-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/revalia/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rhodium-libre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ribes/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ribeye/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ribeye-marrow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/righteous/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1957,6 +2047,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rocknroll-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rokkitt/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/romanesco/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-rondel/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-rondel-coin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-rondel-ring/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-ronzino/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ropa-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rosarivo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-rosmaryn-esoteric/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2004,6 +2098,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ruwudu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/rye/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sacramento/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-saddha/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-saguna-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sahitya/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sail/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2031,12 +2126,14 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/science-gothic/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/scope-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/scoutie-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-scrivi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/seaweed-script/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/secular-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sedan/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sedan-sc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sedgwick-ave/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sedgwick-ave-display/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-seela/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sekuya/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-selawik/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sen/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2053,6 +2150,8 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/share/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/share-tech/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/share-tech-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-shearim/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-shelf-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/shippori-antique/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/shippori-antique-b1/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/shippori-mincho/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2069,6 +2168,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/silkscreen/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/simonetta/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/single-day/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-sinistre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sintony/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sirin-stencil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sirivennela/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2089,6 +2189,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/smooch-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/smythe/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sn-pro/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-snark/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/snippet/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/snowburst-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sofadi-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2098,6 +2199,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sofia-sans-extra-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sofia-sans-semi-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/solitreo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-solvik/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/solway/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/sometype-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/song-myung/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2158,6 +2260,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/suravaram/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/suse/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/suse-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-sutra-mono/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/suwannaphum/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/swanky-and-moo-moo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/nerd-fonts-symbols-only/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2178,7 +2281,10 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tauri/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/taviraj/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/teachers/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-techna-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tekryno/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tektur/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-teleportation-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/telex/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tenali-ramakrishna/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tenor-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2187,6 +2293,13 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/thasadith/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/the-girl-next-door/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/the-nautigal/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-thoorigai/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-applique/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-chain/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-plain/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-running/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-satin/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-threadline-woven/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tienne/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tiktok-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tillana/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2206,10 +2319,16 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tiro-tamil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tiro-telugu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tirra/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tishte-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tishte-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/titan-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/titillium-web/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tomorrow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tourney/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tracet-lligada/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tracet-lligada-dotted/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tracet-pal/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-tracet-pal-dotted/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/trade-winds/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/train-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-traveller-screen/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2225,6 +2344,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/tulpen-one/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-turkelton-two/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/turret-road/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-turtle-smooth/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/twinkle-star/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ubuntu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/ubuntu-condensed/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2256,6 +2376,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/varta/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vast-shadow/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vazirmatn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-vektra/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vend-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-vermiglione/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vesper-libre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2269,6 +2390,7 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-vigil-serif/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vina-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-virgil/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-viriya/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/voces/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/volkhov/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/vollkorn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -2280,6 +2402,8 @@
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/waiting-for-the-sunrise/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/wallpoet/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/walter-turncoat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-wanted-sans/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/fontsource-wanted-sans-std/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/warnes/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/water-brush/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://actiondigitalmedia.github.io/font-sitte/fonts/waterfall/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

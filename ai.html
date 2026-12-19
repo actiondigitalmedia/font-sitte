@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Font AI — Find type for your project</title>
+    <meta name="description" content="Describe your project and get commercial-safe font picks with live preview and PNG export." />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/ai.css" />
+  </head>
+  <body class="ai-page">
+    <header class="site-header">
+      <div class="header-top">
+        <a href="/" class="logo">
+          <span class="logo-mark">FFC</span>
+          <span class="logo-text">Free Font <strong>Catalog</strong></span>
+        </a>
+        <nav class="header-nav">
+          <a href="/">Browse</a>
+          <a href="/ai/" class="active">Font AI</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="ai-main">
+      <section class="ai-hero">
+        <h1>Font AI</h1>
+        <p class="ai-lead">Describe what you’re building. We’ll suggest libre, commercial-safe fonts from our catalog and let you export a preview image.</p>
+        <p class="ai-note">Phase 1 uses on-device matching (no account). Phase 2 can plug in a real LLM on your own API key.</p>
+      </section>
+
+      <section class="ai-compose">
+        <label class="field">
+          <span>What do you need this font for?</span>
+          <textarea id="brief" rows="4" placeholder="e.g. Old English headline for a metal band poster, needs to feel medieval but still readable at large sizes"></textarea>
+        </label>
+        <div class="ai-actions">
+          <button type="button" id="find-btn" class="btn-primary">Find fonts</button>
+          <label class="field inline">
+            <span>Results</span>
+            <select id="result-limit">
+              <option value="6">6</option>
+              <option value="12" selected>12</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section id="ai-results" class="ai-results" hidden>
+        <h2>Suggested fonts</h2>
+        <div id="ai-result-list" class="ai-result-list"></div>
+      </section>
+
+      <section id="ai-studio" class="ai-studio" hidden>
+        <h2>Preview studio</h2>
+        <p id="studio-font-name" class="studio-font-name"></p>
+        <label class="field">
+          <span>Preview text</span>
+          <input id="preview-text" type="text" value="The quick brown fox jumps over the lazy dog" />
+        </label>
+        <label class="field">
+          <span>Size</span>
+          <input id="preview-size" type="range" min="24" max="120" value="64" />
+        </label>
+        <div class="studio-canvas-wrap">
+          <canvas id="preview-canvas" width="1200" height="400" aria-label="Font preview"></canvas>
+        </div>
+        <div class="ai-actions">
+          <button type="button" id="render-btn" class="btn-primary">Update preview</button>
+          <button type="button" id="download-png" class="btn-secondary">Download PNG</button>
+          <a id="studio-specimen" href="#" class="btn-secondary">Specimen page</a>
+        </div>
+      </section>
+
+      <p id="ai-status" class="status loading" hidden></p>
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="/">← Back to catalog</a> · <a href="/privacy.html">Privacy</a></p>
+    </footer>
+
+    <script src="/ai.js" defer></script>
+  </body>
+</html>
