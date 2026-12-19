@@ -60,6 +60,15 @@ python3 scripts/discover_fonts.py
 python3 scripts/apply_style_tags.py   # only if you skipped aggregate
 ```
 
+## Staging SEO (sitemaps, Search Console, Bing)
+
+The original `actiondigitalmedia/seo-engine` repo stays untouched. This site uses a fork at [`seo-engine/`](seo-engine/) plus [`scripts/seo_publish.py`](scripts/seo_publish.py).
+
+`python3 scripts/build_site.py` writes a sitemap index, family sitemaps, and `robots.txt` for the GitHub Pages staging URL. Search Console / Bing verification tokens come from environment variables or GitHub Actions secrets, never a project `.env`.
+
+Dashboard steps: [`docs/GSC_BING_SETUP.md`](docs/GSC_BING_SETUP.md)
+
+
 ### Aggregate options
 
 ```bash
@@ -117,9 +126,13 @@ free-font-site/
 │   ├── aggregate.py           # Main orchestrator
 │   ├── discover_fonts.py      # Weekly source diff reports
 │   ├── apply_style_tags.py    # Style taxonomy → catalog
+│   ├── seo_publish.py         # Sitemap index + webmaster files
+│   ├── verify_seo.py          # Staging SEO checks
 │   └── sources/               # Per-source fetch adapters
+├── seo-engine/                # Fork of seo-engine; original repo untouched
 ├── discovery/                 # Registry, taxonomy, approved candidates, reports/
 ├── docs/font-discovery-operation.md
+├── docs/GSC_BING_SETUP.md
 ├── data/
 │   ├── raw/                   # Cached API responses (gitignored)
 │   └── output/                # catalog.json, catalog.csv, by-source/

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://demo.example/guide",
+    "status": 200,
+    "canonical": "https://demo.example/guide",
+    "indexable": true,
+    "lang": "en",
+    "hreflang": [{"lang": "en"}, {"lang": "zh-CN"}],
+    "vitals": {"lcp": 2.1, "inp": 150, "cls": 0.05},
+    "primary_query": "how demo example works",
+    "questions": ["what is it"],
+    "type": "article",
+    "schema": ["Article"]
+  },
+  {
+    "url": "https://demo.example/guide-old",
+    "status": 200,
+    "canonical": "https://demo.example/guide",
+    "indexable": true,
+    "primary_query": "how demo example works"
+  }
+]

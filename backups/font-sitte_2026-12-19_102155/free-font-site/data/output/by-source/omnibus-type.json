@@ -1,0 +1,301 @@
+{
+  "source": "omnibus-type",
+  "count": 7,
+  "fonts": [
+    {
+      "id": "omnibus-archivoblack",
+      "family_name": "ArchivoBlack",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/ArchivoBlack",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 41,
+      "date_added": null,
+      "last_modified": "2026-09-28T21:35:33Z",
+      "preview_text": "Archivo Black is a grotesque sans serif typeface",
+      "download_url": "https://github.com/Omnibus-Type/ArchivoBlack.git",
+      "github_url": "https://github.com/Omnibus-Type/ArchivoBlack",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-archivonarrow",
+      "family_name": "ArchivoNarrow",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/ArchivoNarrow",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 30,
+      "date_added": null,
+      "last_modified": "2026-09-28T21:32:46Z",
+      "preview_text": "Archivo is a grotesque sans serif typeface family ",
+      "download_url": "https://github.com/Omnibus-Type/ArchivoNarrow.git",
+      "github_url": "https://github.com/Omnibus-Type/ArchivoNarrow",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-asap-symbol",
+      "family_name": "Asap Symbol",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/Asap-Symbol",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "brand-grade",
+        "libre",
+        "omnibus-type",
+        "sans-serif"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 17,
+      "date_added": null,
+      "last_modified": "2026-07-30T19:00:21Z",
+      "preview_text": "Asap-Symbol files",
+      "download_url": "https://github.com/Omnibus-Type/Asap-Symbol.git",
+      "github_url": "https://github.com/Omnibus-Type/Asap-Symbol",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-asapcondensed",
+      "family_name": "AsapCondensed",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/AsapCondensed",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 15,
+      "date_added": null,
+      "last_modified": "2026-09-28T21:35:45Z",
+      "preview_text": "Asap Condensed offers a standardized character width on all styles.",
+      "download_url": "https://github.com/Omnibus-Type/AsapCondensed.git",
+      "github_url": "https://github.com/Omnibus-Type/AsapCondensed",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-pragatinarrow",
+      "family_name": "PragatiNarrow",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/PragatiNarrow",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 17,
+      "date_added": null,
+      "last_modified": "2026-02-08T09:48:02Z",
+      "preview_text": "Pragati Narrow is a libre Devanagari typeface family designed as a complement to Archivo Narrow",
+      "download_url": "https://github.com/Omnibus-Type/PragatiNarrow.git",
+      "github_url": "https://github.com/Omnibus-Type/PragatiNarrow",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-saira-parametric",
+      "family_name": "Saira Parametric",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/Saira_Parametric",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 8,
+      "date_added": null,
+      "last_modified": "2026-11-13T21:17:35Z",
+      "preview_text": "Fully parametric version of Saira made with AVAR2 data (work in progress)",
+      "download_url": "https://github.com/Omnibus-Type/Saira_Parametric.git",
+      "github_url": "https://github.com/Omnibus-Type/Saira_Parametric",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    },
+    {
+      "id": "omnibus-tools",
+      "family_name": "Tools",
+      "license_type": "OFL",
+      "license_url": "https://openfontlicense.org",
+      "commercial_use": true,
+      "source": "omnibus-type",
+      "source_url": "https://github.com/Omnibus-Type/Tools",
+      "foundry": "Omnibus Type",
+      "designers": [],
+      "category": "sans-serif",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "tags": [
+        "omnibus-type",
+        "libre",
+        "brand-grade"
+      ],
+      "featured": true,
+      "featured_lists": [
+        "omnibus-type"
+      ],
+      "variable": false,
+      "axes": [],
+      "popularity": 3,
+      "date_added": null,
+      "last_modified": "2026-11-30T04:26:23Z",
+      "preview_text": "Open-source font from Omnibus Type",
+      "download_url": "https://github.com/Omnibus-Type/Tools.git",
+      "github_url": "https://github.com/Omnibus-Type/Tools",
+      "variants": [
+        {
+          "name": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {}
+        }
+      ],
+      "style_tags": []
+    }
+  ]
+}

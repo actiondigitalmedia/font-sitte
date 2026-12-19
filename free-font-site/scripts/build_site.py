@@ -7,8 +7,15 @@ import html
 import json
 import os
 import shutil
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+SCRIPTS = Path(__file__).resolve().parent
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+
+from seo_publish import publish as publish_seo
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
@@ -139,18 +146,6 @@ def privacy_page() -> str:
 </body></html>"""
 
 
-def build_sitemap(fonts: list[dict], categories: list[str]) -> str:
-    urls = [
-        f"  <url><loc>{SITE_URL}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>",
-        f"  <url><loc>{SITE_URL}/ai/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>",
-    ]
-    for cat in categories:
-        urls.append(f"  <url><loc>{SITE_URL}/category/{cat}/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>")
-    for font in fonts:
-        urls.append(f"  <url><loc>{SITE_URL}/fonts/{font['id']}/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>")
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>"
-
-
 def main() -> None:
     if not CATALOG_LITE.exists():
         raise SystemExit("Run build_web_catalog.py first")
@@ -206,11 +201,16 @@ def main() -> None:
         (cat_dir / cat / "index.html").write_text(category_page(cat, by_category[cat]), encoding="utf-8")
 
     (DIST / "privacy.html").write_text(privacy_page(), encoding="utf-8")
-    (DIST / "sitemap.xml").write_text(build_sitemap(fonts, categories), encoding="utf-8")
-    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (DIST / "ads.txt").write_text(f"google.com, {ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
+    seo = publish_seo(DIST, catalog, fonts, categories)
 
-    print(f"Built static site: {len(fonts)} specimen pages, {len(categories)} categories → {DIST}")
+    print(
+        f"Built static site: {len(fonts)} specimen pages, {len(categories)} categories, "
+        f"{seo['url_count']} sitemap URLs → {DIST}"
+    )
+    from verify_seo import main as verify_seo
+
+    verify_seo()
 
 
 if __name__ == "__main__":
