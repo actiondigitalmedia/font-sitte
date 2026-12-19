@@ -46,6 +46,11 @@ class FontSiteHandler(SimpleHTTPRequestHandler):
             self.send_header("Location", "/")
             self.end_headers()
             return
+        if parsed.path.rstrip("/") == "/ai" and SERVE_ROOT == ROOT:
+            self.send_response(302)
+            self.send_header("Location", "/web/ai.html")
+            self.end_headers()
+            return
         super().do_GET()
 
     def _proxy_font(self, raw_url: str) -> None:

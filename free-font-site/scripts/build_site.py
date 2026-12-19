@@ -140,7 +140,10 @@ def privacy_page() -> str:
 
 
 def build_sitemap(fonts: list[dict], categories: list[str]) -> str:
-    urls = [f"  <url><loc>{SITE_URL}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    urls = [
+        f"  <url><loc>{SITE_URL}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{SITE_URL}/ai/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>",
+    ]
     for cat in categories:
         urls.append(f"  <url><loc>{SITE_URL}/category/{cat}/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>")
     for font in fonts:
@@ -160,12 +163,28 @@ def main() -> None:
     DIST.mkdir(parents=True)
 
     # Copy main UI assets to dist root
-    for name in ["index.html", "app.js", "styles.css", "ads.js", "specimen.js", "catalog-lite.json"]:
+    for name in [
+        "index.html",
+        "app.js",
+        "styles.css",
+        "ads.js",
+        "specimen.js",
+        "catalog-lite.json",
+        "ai.html",
+        "ai.js",
+        "ai.css",
+    ]:
         src = WEB / name
         if src.exists():
             shutil.copy2(src, DIST / name)
 
     shutil.copy2(ROOT / "health.html", DIST / "health.html")
+
+    ai_page = WEB / "ai.html"
+    if ai_page.exists():
+        ai_dir = DIST / "ai"
+        ai_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ai_page, ai_dir / "index.html")
 
     # Specimen pages
     by_category: dict[str, list] = {}
