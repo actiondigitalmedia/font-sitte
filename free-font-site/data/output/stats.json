@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-15T01:11:19+00:00",
-  "total_families": 2350,
-  "total_variants": 10246,
+  "generated_at": "2026-12-21T14:45:44+00:00",
+  "total_families": 2473,
+  "total_variants": 10732,
   "featured_count": 196,
   "license_policy": "libre-commercial-safe",
   "categories": {
-    "sans-serif": 849,
-    "display": 543,
-    "serif": 396,
-    "handwriting": 369,
-    "monospace": 133,
+    "sans-serif": 881,
+    "display": 597,
+    "serif": 413,
+    "handwriting": 377,
+    "monospace": 145,
     "other": 55,
     "script": 4,
     "slab-serif": 1
   },
   "top_licenses": {
-    "OFL": 2252,
+    "OFL": 2375,
     "ITF FFL": 64,
     "Mixed": 28,
     "MIT": 3,
@@ -34,7 +34,7 @@
     },
     {
       "id": "fontsource",
-      "families": 263
+      "families": 386
     },
     {
       "id": "omnibus-type",
@@ -66,12 +66,12 @@
     }
   ],
   "style_tag_counts": {
-    "brand-display": 636,
-    "slab-workhorse": 404,
-    "handwritten-script": 399,
-    "monospace-dev": 176,
-    "web-modern": 55,
-    "pixel-retro": 36,
+    "brand-display": 691,
+    "slab-workhorse": 421,
+    "handwritten-script": 407,
+    "monospace-dev": 188,
+    "web-modern": 56,
+    "pixel-retro": 37,
     "experimental": 27,
     "y2k-web": 9,
     "old-english": 7
