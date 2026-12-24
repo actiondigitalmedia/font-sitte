@@ -16,6 +16,10 @@
 - [x] JSON-LD structured data on specimen pages
 - [x] Open Graph + Twitter meta tags
 - [x] Static site builder `scripts/build_site.py`
+- [x] Fork seo-engine into the font site; sitemap index + family sitemaps
+- [ ] Verify Google Search Console URL-prefix property
+- [ ] Verify Bing Webmaster Tools
+- [ ] Submit staging sitemap in GSC and Bing
 
 ## Phase 3 — Monetization ✅ (scaffold)
 - [x] Ad slot placeholders (header, sidebar, in-feed, footer, specimen)

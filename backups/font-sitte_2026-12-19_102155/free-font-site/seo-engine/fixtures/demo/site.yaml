@@ -1,0 +1,60 @@
+id: demo
+domain: demo.example
+enabled: true
+type: content
+cms: none
+publish_adapter: manual
+reach: international
+markets:
+  - country: US
+    language: en
+  - country: CN
+    language: zh
+gsc_property: "sc-domain:demo.example"
+bing_site: "https://demo.example/"
+ga4_property: ""
+webmaster:
+  indexnow: true
+  yandex: false
+  naver: false
+  baidu: true
+adsense_account: ""
+competitors:
+  - rival-a.example
+  - rival-b.example
+brand_terms:
+  - demo brand
+engines:
+  - google
+  - bing
+  - duckduckgo
+  - yahoo
+  - ecosia
+  - brave
+  - baidu
+kpis:
+  striking_distance_top10:
+    target: 2
+    window_days: 28
+  nonbrand_click_growth:
+    target: 10
+    window_days: 28
+  indexed_ratio:
+    target: 0.8
+    window_days: 28
+  new_referring_domains:
+    target: 1
+    window_days: 28
+spend_caps:
+  serp: 0
+  keywords: 0
+  backlinks: 0
+content:
+  voice: "specific, sourced, human reviewed"
+  authors:
+    - editor
+  publish_rules:
+    - no scaled pages
+    - person reviews before publish
+notes: |
+  Fixture site. cms none. Not a live property.

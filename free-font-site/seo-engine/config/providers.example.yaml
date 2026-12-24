@@ -1,0 +1,14 @@
+default:
+  gsc: engine
+  bing: engine
+  indexnow: engine
+  keywords: fixtures
+  backlinks: fixtures
+  serp: disabled
+  dataforseo: disabled
+interactive:
+  google_bing: search-console-mcp
+  sitemap_inspection_on_site_branch: mcp-gsc
+  keywords_competitors: openseo
+scheduled:
+  calls_mcp: false

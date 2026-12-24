@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-19T10:21:55+00:00",
+  "project": "font-sitte",
+  "branch": "cursor/font-seo-sitemaps-43e3",
+  "total_families": 2350,
+  "contents": [
+    "free-font-site/ (no data/raw/, no dist/)",
+    "memory-bank/",
+    "discovery-snapshot/",
+    "catalog-snapshot.json"
+  ],
+  "reuse": {
+    "coupon_site": "Copy scripts/discover_fonts.py, discovery/sources-registry.json, scheduled_refresh pattern",
+    "agents": "Use docs/cloud-agent-catalog-runbook.md as automation prompt template"
+  },
+  "restore_hint": "Unpack tarball; copy free-font-site/ and memory-bank/ to repo root; pip install -r requirements.txt; python3 scripts/scheduled_refresh.py"
+}

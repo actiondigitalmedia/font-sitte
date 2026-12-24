@@ -51,6 +51,10 @@ jobs:
       - name: Refresh catalog and build static site
         env:
           SITE_URL: https://actiondigitalmedia.github.io/font-sitte
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION }}
+          GOOGLE_HTML_VERIFICATION: ${{ secrets.GOOGLE_HTML_VERIFICATION }}
+          BING_SITE_AUTH: ${{ secrets.BING_SITE_AUTH }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
           set -e
           ARGS=()
