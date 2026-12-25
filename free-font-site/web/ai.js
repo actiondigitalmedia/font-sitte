@@ -1,4 +1,17 @@
-const CATALOG_URL = "/catalog-lite.json";
+function siteBase() {
+  const tag = document.querySelector('script[src$="ai.js"]');
+  if (!tag) return "";
+  return new URL(tag.getAttribute("src"), location.href).pathname.replace(/\/[^/]+$/, "");
+}
+
+function sitePath(path) {
+  const base = siteBase();
+  if (!path.startsWith("/")) path = `/${path}`;
+  if (base && (path === base || path.startsWith(`${base}/`))) return path;
+  return `${base}${path}`;
+}
+
+const CATALOG_URL = sitePath("/catalog-lite.json");
 const ALPHABET = "Aa Bb Cc";
 
 const INTENT_RULES = [
@@ -172,7 +185,7 @@ function selectFont(font, rowEl) {
   const studio = document.getElementById("ai-studio");
   studio.hidden = false;
   document.getElementById("studio-font-name").textContent = font.family_name;
-  document.getElementById("studio-specimen").href = `/fonts/${font.id}/`;
+  document.getElementById("studio-specimen").href = sitePath(`/fonts/${font.id}/`);
   document.getElementById("preview-text").value = font.preview_text || "The quick brown fox jumps over the lazy dog";
   renderCanvas();
 }

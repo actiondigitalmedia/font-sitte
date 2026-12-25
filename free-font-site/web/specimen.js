@@ -3,8 +3,10 @@
   const el = document.getElementById("specimen-preview");
   if (!el) return;
 
+  const tag = document.querySelector('script[src$="specimen.js"]');
+  const base = tag ? new URL(tag.getAttribute("src"), location.href).pathname.replace(/\/[^/]+$/, "") : "";
   const fontId = el.dataset.fontId;
-  const res = await fetch("/catalog-lite.json");
+  const res = await fetch(`${base}/catalog-lite.json`);
   const catalog = await res.json();
   const font = catalog.fonts.find((f) => f.id === fontId);
   if (!font?.preview_woff2) return;
