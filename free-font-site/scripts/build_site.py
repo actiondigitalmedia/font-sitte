@@ -6,20 +6,45 @@ from __future__ import annotations
 import html
 import json
 import os
+import re
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
 CATALOG_LITE = WEB / "catalog-lite.json"
 SITE_URL = os.environ.get("SITE_URL", "https://actiondigitalmedia.github.io/font-sitte").rstrip("/")
+BASE_PATH = urlparse(SITE_URL).path.rstrip("/")
 ADSENSE_PUB = os.environ.get("ADSENSE_PUB_ID", "pub-XXXXXXXXXXXXXXXX")
 
 
 def esc(text: str) -> str:
     return html.escape(str(text or ""))
+
+
+def site_href(path: str) -> str:
+    """Prefix root-relative URLs with the GitHub Pages project path."""
+    if path.startswith(("http://", "https://", "mailto:", "#")):
+        return path
+    if not path.startswith("/"):
+        path = "/" + path
+    if BASE_PATH and (path == BASE_PATH or path.startswith(BASE_PATH + "/")):
+        return path
+    return f"{BASE_PATH}{path}"
+
+
+def rewrite_root_links(text: str) -> str:
+    if not BASE_PATH:
+        return text
+
+    def repl(match: re.Match) -> str:
+        attr, quote, value = match.group(1), match.group(2), match.group(3)
+        return f"{attr}={quote}{site_href(value)}{quote}"
+
+    return re.sub(r"""\b(href|src)=(["'])(/[^"']*)\2""", repl, text)
 
 
 def site_head(title: str, description: str, path: str, og_type: str = "website") -> str:
@@ -40,7 +65,7 @@ def site_head(title: str, description: str, path: str, og_type: str = "website")
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="{esc(title)}" />
   <meta name="twitter:description" content="{esc(description)}" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="{site_href("/styles.css")}" />
 </head>"""
 
 
@@ -80,13 +105,13 @@ def specimen_page(font: dict, similar: list[dict]) -> str:
         style_html = f'<div class="badges">{chips}</div>'
 
     similar_html = "".join(
-        f'<a class="chip" href="/fonts/{esc(s["id"])}/">{esc(s["family_name"])}</a>' for s in similar[:6]
+        f'<a class="chip" href="{site_href("/fonts/" + s["id"] + "/")}">{esc(s["family_name"])}</a>' for s in similar[:6]
     )
 
     return f"""{site_head(title, desc, path, "article")}
 {font_json_ld(font, url)}
 <body class="specimen-page">
-  <header class="header"><div class="header-inner"><div class="brand"><a href="/" style="color:inherit;text-decoration:none"><h1>{esc(font['family_name'])}</h1></a><p class="subtitle">Free {esc(font['license_type'])} font · {esc(font['category'])}</p></div></div></header>
+  <header class="header"><div class="header-inner"><div class="brand"><a href="{site_href("/")}" style="color:inherit;text-decoration:none"><h1>{esc(font['family_name'])}</h1></a><p class="subtitle">Free {esc(font['license_type'])} font · {esc(font['category'])}</p></div></div></header>
   <main class="specimen-main">
     <div class="ad-slot ad-leaderboard" data-ad-slot="specimen-top"></div>
     <p class="specimen-preview" id="specimen-preview" data-font-id="{esc(font['id'])}">{esc(font.get('preview_text') or 'The quick brown fox jumps over the lazy dog')}</p>
@@ -97,12 +122,12 @@ def specimen_page(font: dict, similar: list[dict]) -> str:
       <div><dt>Category</dt><dd>{esc(font['category'])}</dd></div>
       <div><dt>Styles</dt><dd>{font.get('variant_count') or len(font.get('variants') or [])}</dd></div>
     </dl>
-    <div class="links">{''.join(links)} <a href="/">← Browse all fonts</a></div>
+    <div class="links">{''.join(links)} <a href="{site_href("/")}">← Browse all fonts</a></div>
     <section><h2>Similar fonts</h2><div class="chips">{similar_html}</div></section>
   </main>
-  <footer class="site-footer"><a href="/privacy.html">Privacy</a> · <a href="/">Catalog</a></footer>
-  <script src="/specimen.js" defer></script>
-  <script src="/ads.js" defer></script>
+  <footer class="site-footer"><a href="{site_href("/privacy.html")}">Privacy</a> · <a href="{site_href("/")}">Catalog</a></footer>
+  <script src="{site_href("/specimen.js")}" defer></script>
+  <script src="{site_href("/ads.js")}" defer></script>
 </body></html>"""
 
 
@@ -111,14 +136,14 @@ def category_page(category: str, fonts: list[dict]) -> str:
     title = f"Free {category.replace('-', ' ').title()} Fonts — Commercial Use"
     desc = f"Browse {len(fonts)} free libre {category} fonts safe for commercial use."
     items = "".join(
-        f'<li><a href="/fonts/{esc(f["id"])}/">{esc(f["family_name"])}</a> <span class="meta">{esc(f["license_type"])}</span></li>'
+        f'<li><a href="{site_href("/fonts/" + f["id"] + "/")}">{esc(f["family_name"])}</a> <span class="meta">{esc(f["license_type"])}</span></li>'
         for f in fonts[:500]
     )
     return f"""{site_head(title, desc, path)}
 <body>
   <header class="header"><div class="header-inner"><div class="brand"><h1>{esc(category.replace('-', ' ').title())} Fonts</h1><p class="subtitle">{len(fonts)} free commercial-safe families</p></div></div></header>
-  <main class="specimen-main"><ul class="category-list">{items}</ul><p><a href="/">← All fonts</a></p></main>
-  <script src="/ads.js" defer></script>
+  <main class="specimen-main"><ul class="category-list">{items}</ul><p><a href="{site_href("/")}">← All fonts</a></p></main>
+  <script src="{site_href("/ads.js")}" defer></script>
 </body></html>"""
 
 
@@ -134,7 +159,7 @@ def privacy_page() -> str:
     <p>Font files are served from original sources (Google Fonts, Fontshare, etc.). We do not claim ownership of typefaces. See each font's license page.</p>
     <h2>Contact</h2>
     <p>Repository: <a href="https://github.com/actiondigitalmedia/font-sitte">github.com/actiondigitalmedia/font-sitte</a></p>
-    <p><a href="/">← Back to catalog</a></p>
+    <p><a href="{site_href("/")}">← Back to catalog</a></p>
   </main>
 </body></html>"""
 
@@ -176,7 +201,10 @@ def main() -> None:
     ]:
         src = WEB / name
         if src.exists():
-            shutil.copy2(src, DIST / name)
+            if name.endswith((".html", ".js")):
+                (DIST / name).write_text(rewrite_root_links(src.read_text(encoding="utf-8")), encoding="utf-8")
+            else:
+                shutil.copy2(src, DIST / name)
 
     shutil.copy2(ROOT / "health.html", DIST / "health.html")
 
@@ -184,7 +212,7 @@ def main() -> None:
     if ai_page.exists():
         ai_dir = DIST / "ai"
         ai_dir.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(ai_page, ai_dir / "index.html")
+        (ai_dir / "index.html").write_text(rewrite_root_links(ai_page.read_text(encoding="utf-8")), encoding="utf-8")
 
     # Specimen pages
     by_category: dict[str, list] = {}

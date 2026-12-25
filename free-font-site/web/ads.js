@@ -46,7 +46,9 @@ function maybeShowCookieBanner() {
   if (localStorage.getItem("font-site-cookie-ok")) return;
   const bar = document.createElement("div");
   bar.className = "cookie-bar";
-  bar.innerHTML = 'We use cookies for analytics and ads. <button id="cookie-accept">Accept</button> <a href="/privacy.html">Privacy</a>';
+  const tag = document.querySelector('script[src$="ads.js"]');
+  const base = tag ? new URL(tag.getAttribute("src"), location.href).pathname.replace(/\/[^/]+$/, "") : "";
+  bar.innerHTML = `We use cookies for analytics and ads. <button id="cookie-accept">Accept</button> <a href="${base}/privacy.html">Privacy</a>`;
   document.body.appendChild(bar);
   document.getElementById("cookie-accept")?.addEventListener("click", () => {
     localStorage.setItem("font-site-cookie-ok", "1");

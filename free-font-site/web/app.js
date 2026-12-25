@@ -1,6 +1,20 @@
 const PAGE_SIZE = 48;
 const PREVIEW_CONCURRENCY = 12;
 const CATALOG_URL = "./catalog-lite.json";
+
+function siteBase() {
+  const tag = document.querySelector('script[src$="app.js"], script[src$="specimen.js"], script[src$="ai.js"]');
+  if (!tag) return "";
+  const url = new URL(tag.getAttribute("src"), location.href);
+  return url.pathname.replace(/\/[^/]+$/, "");
+}
+
+function sitePath(path) {
+  const base = siteBase();
+  if (!path.startsWith("/")) path = `/${path}`;
+  if (base && (path === base || path.startsWith(`${base}/`))) return path;
+  return `${base}${path}`;
+}
 const FAVORITES_KEY = "font-site-favorites";
 const ALPHABET_SAMPLE = "Aa Bb Cc · 0123456789";
 const PAIRING_TARGETS = {
@@ -95,7 +109,7 @@ function suggestPairings(font, limit = 3) {
 }
 
 function chipLinks(fonts) {
-  return fonts.map((f) => `<a class="chip" href="/fonts/${f.id}/">${f.family_name}</a>`).join("");
+  return fonts.map((f) => `<a class="chip" href="${sitePath(`/fonts/${f.id}/`)}">${f.family_name}</a>`).join("");
 }
 
 function escapeHtml(text) {
@@ -286,7 +300,7 @@ function cardHtml(font) {
 
   return `
     <article class="font-card font-row ${hasPreview ? "font-pending" : "font-no-preview"}" data-id="${font.id}">
-      <a href="/fonts/${font.id}/" class="font-card__preview-link" onclick="event.stopPropagation()">
+      <a href="${sitePath(`/fonts/${font.id}/`)}" class="font-card__preview-link" onclick="event.stopPropagation()">
         <div class="font-card__preview-pane">
           <p class="font-card__title-sample" data-font-sample title="${name}">${name}</p>
           <div class="font-card__samples">
@@ -298,7 +312,7 @@ function cardHtml(font) {
       </a>
       <div class="font-card__footer">
         <div class="font-card__meta">
-          <h2 class="font-card__name"><a href="/fonts/${font.id}/">${name}</a></h2>
+          <h2 class="font-card__name"><a href="${sitePath(`/fonts/${font.id}/`)}">${name}</a></h2>
           <p class="font-card__sub">${escapeHtml(font.license_type)} · ${styleCount} styles · ${escapeHtml(font.category)}</p>
         </div>
         <div class="font-card__actions">
@@ -360,7 +374,7 @@ async function openDetail(font) {
   const isFav = getFavorites().has(font.id);
 
   const links = [
-    `<a href="/fonts/${font.id}/">Specimen page</a>`,
+    `<a href="${sitePath(`/fonts/${font.id}/`)}">Specimen page</a>`,
     font.source_url ? `<a href="${font.source_url}" target="_blank" rel="noopener">Source</a>` : "",
     font.download_url ? `<a href="${font.download_url}" target="_blank" rel="noopener">Download</a>` : "",
     font.github_url ? `<a href="${font.github_url}" target="_blank" rel="noopener">GitHub</a>` : "",
