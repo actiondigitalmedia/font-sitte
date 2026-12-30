@@ -31,16 +31,42 @@ def _parse_metadata_response(text: str) -> dict[str, Any]:
     return json.loads(text)
 
 
-def _infer_license(family: dict[str, Any]) -> str:
-    name = family.get("family", "")
-    slug = slugify(name)
-    for directory, license_name in LICENSE_DIRS.items():
-        url = f"https://github.com/google/fonts/tree/main/{directory}/{slug}"
-        # METADATA doesn't always include license; infer from repo structure convention
-        if family.get("isNoto"):
-            return "OFL"
-    # Default for Google Fonts catalog — all are open source
-    return "OFL"
+def _dir_key(name: str) -> str:
+    """google/fonts folder names are the family name lowercased with spaces/punctuation removed."""
+    return "".join(ch for ch in name.lower() if ch.isalnum())
+
+
+def fetch_license_dirs() -> dict[str, str]:
+    """Map folder key -> license dir ('ofl' | 'apache' | 'ufl') from the google/fonts repo tree."""
+    import os
+    headers = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    api = "https://api.github.com/repos/google/fonts/git/trees"
+    root = requests.get(f"{api}/main", headers=headers, timeout=60)
+    root.raise_for_status()
+    out: dict[str, str] = {}
+    for node in root.json().get("tree", []):
+        if node.get("path") in LICENSE_DIRS and node.get("type") == "tree":
+            sub = requests.get(f"{api}/{node['sha']}", headers=headers, timeout=120)
+            sub.raise_for_status()
+            for child in sub.json().get("tree", []):
+                if child.get("type") == "tree":
+                    out[child["path"]] = node["path"]
+    return out
+
+
+def _license_dir(family: dict[str, Any], dirs: dict[str, str]) -> tuple[str, str]:
+    """Return (license dir, folder key). Unknown families fall back to ofl (most of the catalog)."""
+    key = _dir_key(family.get("family", ""))
+    return dirs.get(key, "ofl"), key
+
+
+LICENSE_URLS = {
+    "OFL": "https://openfontlicense.org",
+    "Apache-2.0": "https://www.apache.org/licenses/LICENSE-2.0",
+    "UFL": "https://ubuntu.com/legal/font-licence",
+}
 
 
 def fetch_raw() -> dict[str, Any]:
@@ -54,6 +80,11 @@ def fetch_raw() -> dict[str, Any]:
         "family_count": len(data.get("familyMetadataList", [])),
         "families": data.get("familyMetadataList", []),
     }
+    try:
+        payload["license_dirs"] = fetch_license_dirs()
+    except Exception as exc:  # keep the run going; links fall back to ofl/
+        print(f"  ! google/fonts license map unavailable: {exc}")
+        payload["license_dirs"] = {}
     save_json(RAW_DIR / "google-fonts.json", payload)
     return payload
 
@@ -65,13 +96,15 @@ def to_catalog_entries(raw: dict[str, Any] | None = None) -> list[dict[str, Any]
         raw = load_json(RAW_DIR / "google-fonts.json")
 
     entries: list[dict[str, Any]] = []
+    dirs = raw.get("license_dirs") or {}
     for family in raw.get("families", []):
         name = family.get("family", "").strip()
         if not name:
             continue
 
         slug = slugify(name)
-        license_type = _infer_license(family)
+        lic_dir, dir_key = _license_dir(family, dirs)
+        license_type = LICENSE_DIRS[lic_dir]
         fonts_meta = family.get("fonts", {}) or {}
         variants = []
         for key in sorted(fonts_meta.keys(), key=lambda k: (parse_google_variant_key(k)[0], parse_google_variant_key(k)[1])):
@@ -90,7 +123,7 @@ def to_catalog_entries(raw: dict[str, Any] | None = None) -> list[dict[str, Any]
             "id": slug,
             "family_name": name,
             "license_type": license_type,
-            "license_url": "https://openfontlicense.org",
+            "license_url": LICENSE_URLS.get(license_type, "https://openfontlicense.org"),
             "commercial_use": is_commercial_ok(license_type),
             "source": "google-fonts",
             "source_url": f"https://fonts.google.com/specimen/{name.replace(' ', '+')}",
@@ -115,8 +148,8 @@ def to_catalog_entries(raw: dict[str, Any] | None = None) -> list[dict[str, Any]
             "date_added": family.get("dateAdded"),
             "last_modified": family.get("lastModified"),
             "preview_text": "The quick brown fox jumps over the lazy dog",
-            "download_url": f"https://github.com/google/fonts/tree/main/ofl/{slug}",
-            "github_url": f"https://github.com/google/fonts/tree/main/ofl/{slug}",
+            "download_url": f"https://github.com/google/fonts/tree/main/{lic_dir}/{dir_key}",
+            "github_url": f"https://github.com/google/fonts/tree/main/{lic_dir}/{dir_key}",
             "variants": variants,
         })
 
