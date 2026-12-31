@@ -1,0 +1,1296 @@
+{
+  "source": "nerd-fonts",
+  "count": 28,
+  "fonts": [
+    {
+      "id": "nerd-fonts-3270",
+      "family_name": "3270",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "3270 Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/3270.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/3270.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-annotation-mono",
+      "family_name": "Annotation Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Annotation Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnnotationMono.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnnotationMono.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-big-blue-terminal",
+      "family_name": "Big Blue Terminal",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Big Blue Terminal Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BigBlueTerminal.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BigBlueTerminal.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-code-new-roman",
+      "family_name": "Code New Roman",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Code New Roman Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CodeNewRoman.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CodeNewRoman.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-comic-shanns-mono",
+      "family_name": "Comic Shanns Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Comic Shanns Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ComicShannsMono.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ComicShannsMono.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-daddytime-mono",
+      "family_name": "DaddyTime Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "DaddyTime Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DaddyTimeMono.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DaddyTimeMono.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-envy-code-r",
+      "family_name": "Envy Code R",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Envy Code R Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/EnvyCodeR.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/EnvyCodeR.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-go-mono",
+      "family_name": "Go Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Go Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Go-Mono.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Go-Mono.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-gohu",
+      "family_name": "Gohu",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Gohu Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Gohu.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Gohu.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-heavydata",
+      "family_name": "HeavyData",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "HeavyData Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/HeavyData.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/HeavyData.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-hermit",
+      "family_name": "Hermit",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Hermit Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hermit.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hermit.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-ia-writer",
+      "family_name": "iA Writer",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "iA Writer Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/iA-Writer.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/iA-Writer.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-inconsolata-go",
+      "family_name": "Inconsolata Go",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Inconsolata Go Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/InconsolataGo.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/InconsolataGo.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-inconsolata-lgc",
+      "family_name": "Inconsolata LGC",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Inconsolata LGC Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/InconsolataLGC.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/InconsolataLGC.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-iosevka-term",
+      "family_name": "Iosevka Term",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Iosevka Term Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IosevkaTerm.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IosevkaTerm.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-iosevka-term-slab",
+      "family_name": "Iosevka Term Slab",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Iosevka Term Slab Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IosevkaTermSlab.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IosevkaTermSlab.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev",
+        "slab-workhorse"
+      ]
+    },
+    {
+      "id": "nerd-fonts-m-plus",
+      "family_name": "M+",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "M+ Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/MPlus.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/MPlus.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-meslo",
+      "family_name": "Meslo",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 80,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Meslo Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Meslo.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Meslo.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-monaspace",
+      "family_name": "Monaspace",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Monaspace Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monaspace.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monaspace.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-monofur",
+      "family_name": "Monofur",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Monofur Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monofur.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monofur.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-monoid",
+      "family_name": "Monoid",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Monoid Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monoid.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monoid.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-noto",
+      "family_name": "Noto",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Noto Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Noto.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Noto.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-profont",
+      "family_name": "ProFont",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "ProFont Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ProFont.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ProFont.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-proggyclean",
+      "family_name": "ProggyClean",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "ProggyClean Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ProggyClean.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ProggyClean.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-recursive",
+      "family_name": "Recursive Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Recursive Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Recursive.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Recursive.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "handwritten-script",
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-symbols-only",
+      "family_name": "Symbols Only",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Symbols Only Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/NerdFontsSymbolsOnly.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/NerdFontsSymbolsOnly.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-terminus",
+      "family_name": "Terminus",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 65,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Terminus Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Terminus.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Terminus.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    },
+    {
+      "id": "nerd-fonts-zed-mono",
+      "family_name": "Zed Mono",
+      "license_type": "Mixed",
+      "license_url": "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/refs/heads/master/LICENSE",
+      "commercial_use": true,
+      "source": "nerd-fonts",
+      "source_url": "https://github.com/ryanoasis/nerd-fonts/releases/latest",
+      "foundry": "Nerd Fonts",
+      "designers": [
+        "Ryan L McIntyre (Nerd Fonts Patcher)"
+      ],
+      "category": "monospace",
+      "subsets": [
+        "latin"
+      ],
+      "tags": [
+        "nerd-font",
+        "icons",
+        "developer"
+      ],
+      "featured": false,
+      "featured_lists": [],
+      "variable": false,
+      "axes": [],
+      "popularity": 50,
+      "date_added": null,
+      "last_modified": "2026-09-15T08:20:03.812456Z",
+      "preview_text": "λ ∑ ∞ → dev icons included",
+      "download_url": "https://github.com/ryanoasis/nerd-fonts",
+      "github_url": "https://github.com/ryanoasis/nerd-fonts",
+      "variants": [
+        {
+          "name": "Zed Mono Regular",
+          "weight": 400,
+          "style": "normal",
+          "files": {
+            "tar_xz": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ZedMono.tar.xz",
+            "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ZedMono.zip"
+          }
+        }
+      ],
+      "style_tags": [
+        "monospace-dev"
+      ]
+    }
+  ]
+}

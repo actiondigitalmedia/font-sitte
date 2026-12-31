@@ -1,0 +1,52 @@
+id: example-site
+domain: example.com
+enabled: false
+type: other
+cms: none
+publish_adapter: manual
+reach: national
+markets:
+  - country: US
+    language: en
+gsc_property: ""
+bing_site: ""
+ga4_property: ""
+webmaster:
+  indexnow: false
+  yandex: false
+  naver: false
+  baidu: false
+adsense_account: ""
+competitors: []
+brand_terms: []
+engines:
+  - google
+  - bing
+  - duckduckgo
+  - yahoo
+  - ecosia
+  - brave
+kpis:
+  striking_distance_top10:
+    target: 0
+    window_days: 28
+  nonbrand_click_growth:
+    target: 0
+    window_days: 28
+  indexed_ratio:
+    target: 0
+    window_days: 28
+  new_referring_domains:
+    target: 0
+    window_days: 28
+spend_caps:
+  serp: 0
+  keywords: 0
+  backlinks: 0
+content:
+  voice: ""
+  authors: []
+  publish_rules: []
+notes: |
+  Template. Copy with new-site.sh. cms none is a real site with no CMS.
+  Do not enable until the Search Console property is verified and bound.

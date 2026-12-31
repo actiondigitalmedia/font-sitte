@@ -54,6 +54,11 @@
       "date": "2026-07-19",
       "pattern": "Near-future roadmap: more verified OSS sources, Google AdSense + native ads, SEO per-font pages",
       "context": "User direction for monetization and growth"
+    },
+    {
+      "date": "2026-12-19",
+      "pattern": "Keep the original seo-engine repo untouched; fork it into the target site and add base_url for GitHub Pages path prefixes",
+      "context": "Applying SEO to font-sitte staging without mixing site configs into the shared engine"
     }
   ]
 }

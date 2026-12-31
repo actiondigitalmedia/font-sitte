@@ -1,0 +1,5 @@
+target: github-release
+repo: actiondigitalmedia/seo-engine
+private: true
+tag_prefix: snapshot
+asset_suffix: tar.gz

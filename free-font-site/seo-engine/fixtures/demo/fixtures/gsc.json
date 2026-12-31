@@ -1,0 +1,30 @@
+{
+  "source": "google-search-console:fixture",
+  "fetched_at": "2026-12-15T00:00:00+00:00",
+  "coverage": "fixture",
+  "rows": [
+    {
+      "engine": "google",
+      "query": "demo brand hours",
+      "keyword": "demo brand hours",
+      "page": "https://demo.example/",
+      "clicks": 4,
+      "impressions": 100,
+      "ctr": 0.04,
+      "position": 8.2,
+      "position_kind": "search_console_average"
+    },
+    {
+      "engine": "google",
+      "query": "how demo example works",
+      "keyword": "how demo example works",
+      "page": "https://demo.example/guide",
+      "clicks": 1,
+      "impressions": 80,
+      "ctr": 0.0125,
+      "position": 6.0,
+      "position_kind": "search_console_average"
+    }
+  ],
+  "notes": []
+}

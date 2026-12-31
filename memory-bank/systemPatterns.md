@@ -30,6 +30,7 @@ flowchart LR
 
   subgraph ui [Static Web UI]
     WEB[web/index.html + app.js]
+    SEO[seo-engine fork + seo_publish.py]
   end
 
   sources --> AGG --> MERGE --> JSON

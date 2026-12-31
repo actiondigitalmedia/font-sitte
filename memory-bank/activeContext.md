@@ -1,33 +1,32 @@
 # Active Context
 
-## Current focus (2026-07-27)
-**Continuing Font Discovery Operation** — documented pipeline to find legal free fonts (Old English, Y2K, pixel, web-modern, etc.) and grow the catalog.
+## Current focus (2026-12-19)
+**Staging SEO** — fork of `seo-engine` applied to the font catalog. Original SEO program left untouched.
 
 ## Recent changes
-1. **`docs/font-discovery-operation.md`** — weekly playbook, legal bar, architecture
-2. **`discovery/`** — `sources-registry.json`, `style-taxonomy.json`, `approved-candidates.json`, reports (gitignored)
-3. **`scripts/discover_fonts.py`** — diff raw sources vs catalog; Free Faces scrape for candidates
-4. **`scripts/apply_style_tags.py`** — auto tags on aggregate (9 style buckets)
-5. **UI** — Style filter + badges on cards/detail; specimen pages show style tags
-6. **`approved-candidates`** adapter — human-verified fonts merge into aggregate
-7. **`.github/workflows/discover-fonts.yml`** — Monday discovery artifact
-8. Fixed **`aggregate.py`** (broken `main()`, style tags before single catalog write)
+1. Cloned `actiondigitalmedia/seo-engine` @ `2de3553` into `free-font-site/seo-engine/`
+2. Added `sites/font-sitte` with path-prefixed `base_url` for GitHub Pages staging
+3. `build_site.py` now emits sitemap index + pages/categories/fonts sitemaps + robots.txt
+4. GSC/Bing verification hooks via env/Actions secrets; setup doc at `docs/GSC_BING_SETUP.md`
+5. Site stays `enabled: false` until Search Console is verified
+6. Removed leftover merge-conflict markers in `web/styles.css`
 
 ## How to run
 ```bash
 cd free-font-site
-python3 scripts/build_all.py --discover
+python3 scripts/build_site.py
 python3 scripts/serve.py 8080
 ```
 
-Add a verified font: edit `discovery/approved-candidates.json` → re-run `aggregate.py` or `build_all.py`.
-
 ## Next steps
-- [ ] Merge PR to `main` and confirm GitHub Pages environment enabled
-- [ ] Create Cursor Automation using `docs/cloud-agent-catalog-runbook.md` (weekly license review)
-- [ ] Fix Fontshare discover false positives (64 “missing” names)
+- [ ] Merge SEO PR so staging Pages publishes the new sitemaps
+- [ ] Add GSC URL-prefix property and verification secrets
+- [ ] Add Bing Webmaster site and `BING_SITE_AUTH`
+- [ ] Submit `https://actiondigitalmedia.github.io/font-sitte/sitemap.xml` in both dashboards
+- [ ] Bind `gsc_property` after verification; keep live submits off until then
 
 ## Active decisions
-- Free Faces = **candidates only**, never auto-merge
-- `style_tags` applied every aggregate run from taxonomy + manual tags on approved entries
-- Reports in `discovery/reports/` stay local/CI artifacts (gitignored)
+- Original `seo-engine` repo is not modified
+- Staging only; no custom domain yet
+- Do not create a project `.env`
+- IndexNow stays off / dry-run

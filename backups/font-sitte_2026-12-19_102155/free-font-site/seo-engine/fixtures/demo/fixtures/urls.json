@@ -1,0 +1,33 @@
+[
+  {
+    "loc": "https://demo.example/",
+    "lastmod": "2026-12-01",
+    "status": 200,
+    "indexable": true,
+    "canonical": "https://demo.example/",
+    "family": "main"
+  },
+  {
+    "loc": "https://demo.example/guide",
+    "lastmod": "2026-12-10",
+    "status": 200,
+    "indexable": true,
+    "canonical": "https://demo.example/guide",
+    "family": "guides",
+    "images": ["https://demo.example/guide.jpg"]
+  },
+  {
+    "loc": "http://demo.example/insecure",
+    "status": 200,
+    "indexable": true,
+    "canonical": "http://demo.example/insecure",
+    "family": "main"
+  },
+  {
+    "loc": "https://demo.example/draft",
+    "status": 404,
+    "indexable": false,
+    "canonical": "https://demo.example/draft",
+    "family": "main"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"domain": "directory.example", "target": "rival-a.example"},
+  {"domain": "directory.example", "target": "rival-b.example"},
+  {"domain": "ours.example", "target": "demo.example"},
+  {"domain": "ours.example", "target": "rival-a.example"}
+]

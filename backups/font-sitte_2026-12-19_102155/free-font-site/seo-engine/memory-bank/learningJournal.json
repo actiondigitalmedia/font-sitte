@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-15",
+  "patterns": [
+    {"id": "mixed-cms", "note": "Some sites have a CMS and some do not. cms none is first-class. Placeholders stay cms other until onboarding confirms the CMS."},
+    {"id": "rank-everything-measurable", "note": "Do not copy Bing positions into Brave. Do not invent a rank. Yahoo Japan is not its own series."},
+    {"id": "github-free-private", "note": "Do not call the branch protection or ruleset API. PR-only convention plus CODEOWNERS and pr-checks."},
+    {"id": "pin-installs", "note": "mcp-search-console==0.6.0 and search-console-mcp@2.1.5. requirements.lock freezes the Python install."},
+    {"id": "mcp-readonly-clients", "note": "Deny sitemap, IndexNow, URL submit, and site management tools on the client. Cron uses engine providers."},
+    {"id": "no-env-file", "note": "Never create or overwrite a project .env."},
+    {"id": "preserve-snapshots", "note": "Do not wipe memory-bank or snapshots, including 2026-12-15-amended-plan."}
+  ]
+}

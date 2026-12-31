@@ -1,0 +1,63 @@
+id: font-sitte
+domain: actiondigitalmedia.github.io
+base_url: https://actiondigitalmedia.github.io/font-sitte
+enabled: false
+type: content
+cms: static
+publish_adapter: static-git
+reach: international
+markets:
+  - country: US
+    language: en
+gsc_property: ""
+bing_site: ""
+ga4_property: ""
+webmaster:
+  indexnow: false
+  yandex: false
+  naver: false
+  baidu: false
+adsense_account: ""
+competitors:
+  - 1001fonts.com
+  - fontspace.com
+  - 1001freefonts.com
+brand_terms:
+  - free font catalog
+  - font-sitte
+  - fontfab
+engines:
+  - google
+  - bing
+  - duckduckgo
+  - yahoo
+  - ecosia
+  - brave
+kpis:
+  striking_distance_top10:
+    target: 0
+    window_days: 28
+  nonbrand_click_growth:
+    target: 0
+    window_days: 28
+  indexed_ratio:
+    target: 0
+    window_days: 28
+  new_referring_domains:
+    target: 0
+    window_days: 28
+spend_caps:
+  serp: 0
+  keywords: 0
+  backlinks: 0
+content:
+  voice: "plain, license-accurate, commercial-safe libre fonts"
+  authors: []
+  publish_rules:
+    - no scaled thin pages
+    - specimen pages keep license and source links
+notes: |
+  Staging GitHub Pages property. URL-prefix, not a domain property:
+  https://actiondigitalmedia.github.io/font-sitte/
+  Keep enabled false until Search Console is verified and gsc_property is bound.
+  Do not submit sitemaps or IndexNow until that verification is done.

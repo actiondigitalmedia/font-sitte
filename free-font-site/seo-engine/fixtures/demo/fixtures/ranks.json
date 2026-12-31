@@ -1,0 +1,49 @@
+[
+  {
+    "keyword": "how demo example works",
+    "engine": "google",
+    "market": "US",
+    "device": "mobile",
+    "date": "2026-12-14",
+    "position": 6,
+    "position_kind": "search_console_average",
+    "competitor_position": 3,
+    "competitor": "rival-a.example",
+    "source": "google-search-console:fixture",
+    "coverage": "fixture"
+  },
+  {
+    "keyword": "how demo example works",
+    "engine": "bing",
+    "market": "US",
+    "device": "desktop",
+    "date": "2026-12-14",
+    "position": 9,
+    "position_kind": "webmaster",
+    "competitor_position": 4,
+    "competitor": "rival-a.example",
+    "source": "bing-webmaster:fixture",
+    "coverage": "fixture"
+  },
+  {
+    "keyword": "how demo example works",
+    "engine": "duckduckgo",
+    "market": "US",
+    "device": "desktop",
+    "date": "2026-12-14",
+    "position": 9,
+    "index": "bing",
+    "source": "bing-index:fixture",
+    "coverage": "partial"
+  },
+  {
+    "keyword": "how demo example works",
+    "engine": "brave",
+    "market": "US",
+    "device": "desktop",
+    "date": "2026-12-14",
+    "position": null,
+    "source": "brave:none",
+    "coverage": "partial"
+  }
+]

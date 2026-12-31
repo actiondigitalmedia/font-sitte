@@ -1,0 +1,5 @@
+[
+  {"domain": "news.example", "referring_domains": 3, "exact_match_anchors": 0},
+  {"domain": "old.example", "referring_domains": 1, "exact_match_anchors": 0},
+  {"domain": "spike.example", "referring_domains": 2, "exact_match_anchors": 0}
+]

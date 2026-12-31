@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+out/
+.env
+.env.*
+*.pem
+*credentials*.json
+token.json
+writes.log
+snapshots/cron.log
+.DS_Store

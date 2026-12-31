@@ -1,0 +1,16 @@
+{
+  "project": "seo-engine",
+  "workspace": "/home/pas/Documents/SEO",
+  "status": "work-in-progress",
+  "phase": "engine-v0.1.0-local",
+  "updated": "2026-12-15",
+  "repo": "actiondigitalmedia/seo-engine",
+  "githubPlan": "free",
+  "mainPolicy": "private-pr-convention-codeowners-pr-checks",
+  "goal": "Rank and measure rank versus competitors on every engine that can be measured, for sites with a CMS and sites with none.",
+  "plan": "memory-bank/plans/amended-plan.md",
+  "restorePoint": "snapshots/2026-12-15-amended-plan",
+  "cms": "mixed-none-is-first-class",
+  "liveSites": false,
+  "verify": "scripts/verify.sh passed 2026-12-15"
+}

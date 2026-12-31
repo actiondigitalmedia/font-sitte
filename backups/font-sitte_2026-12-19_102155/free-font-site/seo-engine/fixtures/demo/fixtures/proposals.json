@@ -1,0 +1,10 @@
+[
+  {
+    "summary": "Refresh the guide title using the striking-distance query",
+    "evidence": "query 'how demo example works' average position 6.0 with CTR 0.0125",
+    "source": "google-search-console:fixture",
+    "date": "2026-12-15",
+    "risk": "low",
+    "rollback": "restore the previous title from the page history"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "source": "bing-webmaster:fixture",
+  "fetched_at": "2026-12-15T00:00:00+00:00",
+  "coverage": "fixture",
+  "rows": [
+    {
+      "engine": "bing",
+      "query": "how demo example works",
+      "clicks": 2,
+      "impressions": 40,
+      "ctr": 0.05,
+      "position": 9,
+      "crawl_issue": false
+    }
+  ],
+  "notes": []
+}

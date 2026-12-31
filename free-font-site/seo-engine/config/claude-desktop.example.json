@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "search-console": {
+      "command": "npx",
+      "args": ["-y", "search-console-mcp@2.1.5"]
+    },
+    "gsc": {
+      "command": "uvx",
+      "args": ["mcp-search-console==0.6.0"]
+    },
+    "openseo": {
+      "url": "https://app.openseo.so/mcp"
+    }
+  }
+}

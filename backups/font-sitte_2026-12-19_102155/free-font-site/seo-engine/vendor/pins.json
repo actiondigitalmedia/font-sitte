@@ -1,0 +1,50 @@
+{
+  "recorded": "2026-12-15",
+  "python": "3.12",
+  "packages": {
+    "pyyaml": "6.0.5",
+    "jsonschema": "4.26.0",
+    "pytest": "9.2.0",
+    "google-api-python-client": "2.204.1",
+    "google-auth": "2.63.6"
+  },
+  "mcp": {
+    "mcp-search-console": {
+      "version": "0.6.0",
+      "launch": "uvx mcp-search-console==0.6.0",
+      "upstream": "AminForou/mcp-gsc",
+      "tag": "v0.6.0",
+      "commit": "c14acf58e8e6cf7b825995ede92f95533864e50c",
+      "fork": "actiondigitalmedia/mcp-gsc"
+    },
+    "search-console-mcp": {
+      "version": "2.1.5",
+      "launch": "npx -y search-console-mcp@2.1.5",
+      "upstream": "saurabhsharma2u/search-console-mcp",
+      "tag": "v2.1.5",
+      "commit": "60af5091caaa4dd678c6907a82ededdee8d6e75f",
+      "fork": "actiondigitalmedia/search-console-mcp"
+    },
+    "openseo": {
+      "url": "https://app.openseo.so/mcp",
+      "recorded": "2026-12-15",
+      "package": null
+    }
+  },
+  "deny": {
+    "search-console": [
+      "sitemaps_submit",
+      "sitemaps_delete",
+      "sites_manage",
+      "accounts_manage",
+      "indexing_submit"
+    ],
+    "gsc": [
+      "submit_sitemap",
+      "delete_sitemap",
+      "manage_sitemaps",
+      "add_site",
+      "delete_site"
+    ]
+  }
+}

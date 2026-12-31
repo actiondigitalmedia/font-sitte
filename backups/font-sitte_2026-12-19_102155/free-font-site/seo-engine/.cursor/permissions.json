@@ -1,0 +1,9 @@
+{
+  "autoRun": {
+    "block_instructions": [
+      "Block search-console tools sitemaps_submit, sitemaps_delete, sites_manage, accounts_manage, and indexing_submit.",
+      "Block gsc tools submit_sitemap, delete_sitemap, manage_sitemaps, add_site, and delete_site.",
+      "Block IndexNow sends, URL submission, and site add or delete from MCP tools."
+    ]
+  }
+}

@@ -5,8 +5,8 @@
 
 ## Repository
 - GitHub: `github.com/actiondigitalmedia/font-sitte`
-- Active branch: `cursor/free-font-aggregation-43e3`
-- PR: #1 — libre font aggregation pipeline + browse UI
+- Active branch: `cursor/font-seo-sitemaps-43e3`
+- Staging: `https://actiondigitalmedia.github.io/font-sitte/`
 
 ## Core goal
 Aggregate a large catalog of **commercial-safe libre/open-source fonts** from major sources and provide a browsable website for discovery, preview, and download linking.
@@ -29,7 +29,7 @@ Aggregate a large catalog of **commercial-safe libre/open-source fonts** from ma
 - DaFont / FontSpace (mixed licenses, per-font parsing needed)
 - Hosting font binaries in-repo
 - User accounts, uploads, or font subsetting tools
-- Public deployment (local/Cursor preview only so far)
+- Custom domain (staging is GitHub Pages at `/font-sitte/`)
 
 ## Project folder
 All work lives in `/workspace/free-font-site/` — separate from other projects.
