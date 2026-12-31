@@ -1,6 +1,6 @@
 {
   "source": "velvetyne",
-  "count": 18,
+  "count": 16,
   "fonts": [
     {
       "id": "velvetyne-bilboinc",
@@ -91,50 +91,6 @@
       ]
     },
     {
-      "id": "velvetyne-boeticher",
-      "family_name": "Boeticher",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Boeticher",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "experimental",
-        "contemporary",
-        "libre"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 6,
-      "date_added": null,
-      "last_modified": "2024-03-09T02:22:32Z",
-      "preview_text": "Sailor-like friendly typeface",
-      "download_url": "https://github.com/velvetyne/Boeticher.git",
-      "github_url": "https://github.com/velvetyne/Boeticher",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental"
-      ]
-    },
-    {
       "id": "velvetyne-commune-nuit-debout",
       "family_name": "Commune Nuit Debout",
       "license_type": "OFL",
@@ -209,50 +165,6 @@
       "preview_text": "Libre typeface from Velvetyne",
       "download_url": "https://github.com/velvetyne/courrrier.git",
       "github_url": "https://github.com/velvetyne/courrrier",
-      "variants": [
-        {
-          "name": "Regular",
-          "weight": 400,
-          "style": "normal",
-          "files": {}
-        }
-      ],
-      "style_tags": [
-        "brand-display",
-        "experimental"
-      ]
-    },
-    {
-      "id": "velvetyne-format-1452",
-      "family_name": "Format_1452",
-      "license_type": "OFL",
-      "license_url": "https://openfontlicense.org",
-      "commercial_use": true,
-      "source": "velvetyne",
-      "source_url": "https://github.com/velvetyne/Format_1452",
-      "foundry": "Velvetyne Type Foundry",
-      "designers": [],
-      "category": "display",
-      "subsets": [
-        "latin"
-      ],
-      "tags": [
-        "experimental",
-        "contemporary",
-        "libre"
-      ],
-      "featured": true,
-      "featured_lists": [
-        "velvetyne"
-      ],
-      "variable": false,
-      "axes": [],
-      "popularity": 2,
-      "date_added": null,
-      "last_modified": "2024-09-02T19:59:04Z",
-      "preview_text": "Format 1452 is a Din-like typeface built with modules, without any optical corrections.",
-      "download_url": "https://github.com/velvetyne/Format_1452.git",
-      "github_url": "https://github.com/velvetyne/Format_1452",
       "variants": [
         {
           "name": "Regular",
